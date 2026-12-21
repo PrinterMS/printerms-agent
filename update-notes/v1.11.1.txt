@@ -1,0 +1,8 @@
+Az ügynök e-mailben küldött telepítési linkkel is telepíthető: a link aktiválási kód nélkül a megfelelő hálózathoz kapcsolja a gépet.
+Windowson tálcaikon mutatja az ügynök állapotát, és innen indítható azonnali ellenőrzés vagy a karbantartás.
+Megújult a Windows-telepítő ablaka, és a frissítések a PrinterMS-ben beállított szabály szerint érkeznek.
+Az aláírt ügynökfrissítések 24 órás biztonsági várakozás után települnek.
+Az ügynök csak a jóváhagyott IP-címtartományokban lévő nyomtatókat keresi és olvassa.
+Windowson a gép azonosítója titkosítva tárolódik, macOS-en az ügynök korlátozott jogú rendszerfiókkal fut.
+Lapolvasószámlálók HP és Brother szkennereken, fekete-fehér és színes bontás Epson gépeken, és nincs több téves riasztás Honeywell címkenyomtatókon.
+Biztonsági frissítések az ügynökben és a Windows-telepítőben.

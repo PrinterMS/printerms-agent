@@ -1,0 +1,170 @@
+version: 2
+
+project_name: printerms-agent
+
+before:
+  # ADR-0531
+  hooks:
+    - go run github.com/josephspurrier/goversioninfo/cmd/goversioninfo@v1.4.1
+      -64
+      -o ./cmd/printerms-agent/resource_windows_amd64.syso
+      -ver-major {{ .Major }} -ver-minor {{ .Minor }} -ver-patch {{ .Patch }}
+      -product-ver-major {{ .Major }} -product-ver-minor {{ .Minor }} -product-ver-patch {{ .Patch }}
+      -file-version {{ .Version }} -product-version {{ .Version }}
+      versioninfo.json
+
+# ADR-0531
+builds:
+  - id: printerms-agent
+    main: ./cmd/printerms-agent
+    binary: printerms-agent
+    env:
+      - CGO_ENABLED=0
+    flags:
+      - -trimpath
+      - -buildvcs=false
+    ldflags:
+      - -s -w -X main.version={{ .Version }} -X main.modelDefinitionTrustRoot={{ .Env.MODEL_DEFINITION_TRUST_ROOT }} -X main.agentUpdateTrustRoot={{ .Env.AGENT_UPDATE_TRUST_ROOT }} -X main.windowsArtifactTrustMode={{ .Env.WINDOWS_ARTIFACT_TRUST_MODE }} -X main.windowsSignerIdentityEKU={{ .Env.WINDOWS_SIGNER_IDENTITY_EKU }} -X main.darwinDeveloperTeamID={{ .Env.DARWIN_DEVELOPER_TEAM_ID }}
+    goos: [windows, linux, darwin]
+    goarch: [amd64, arm64]
+    ignore:
+      - goos: windows
+        goarch: arm64
+    hooks:
+      post:
+        - bash ./scripts/check-unsigned.sh "{{ .Path }}" "{{ .Os }}" "{{ .Arch }}"
+        - bash ./scripts/sign-windows.sh "{{ .Path }}"
+
+# ADR-0531
+archives:
+  - id: default
+    ids: [printerms-agent]
+    name_template: "printerms-agent_{{ .Os }}_{{ .Arch }}"
+    formats: ["tar.gz"]
+    format_overrides:
+      - goos: windows
+        formats: ["zip"]
+    files:
+      - agent.example.json
+      - README.md
+      - LICENSE*
+  - id: update-binaries
+    ids: [printerms-agent]
+    formats: [binary]
+    name_template: "printerms-agent_update_{{ .Os }}_{{ .Arch }}"
+
+nfpms:
+  - id: linux-packages
+    package_name: printerms-agent
+    ids: [printerms-agent]
+    file_name_template: "printerms-agent_{{ .Os }}_{{ .Arch }}"
+    vendor: PrinterMS
+    homepage: https://printerms.com
+    maintainer: PrinterMS <support@printerms.com>
+    description: PrinterMS Data Collection Agent - SNMP/IPP printer telemetry over outbound HTTPS.
+    license: FSL-1.1-ALv2
+    formats: [deb, rpm]
+    bindir: /usr/bin
+    contents:
+      - src: packaging/printerms-agent.service
+        dst: /lib/systemd/system/printerms-agent.service
+      - src: packaging/printerms-agent-decommission.service
+        dst: /lib/systemd/system/printerms-agent-decommission.service
+      - src: packaging/printerms-agent-decommission.path
+        dst: /lib/systemd/system/printerms-agent-decommission.path
+      - src: packaging/printerms-agent-update.service
+        dst: /lib/systemd/system/printerms-agent-update.service
+      - src: packaging/printerms-agent-update.path
+        dst: /lib/systemd/system/printerms-agent-update.path
+      - src: agent.example.json
+        dst: /etc/printerms-agent/agent.example.json
+        type: config|noreplace
+    scripts:
+      postinstall: packaging/postinstall.sh
+      preremove: packaging/preremove.sh
+      postremove: packaging/postremove.sh
+
+# ADR-0531
+dockers:
+  - id: amd64
+    goarch: amd64
+    image_templates:
+      - "ghcr.io/printerms/printerms-agent:{{ .Version }}-amd64"
+    dockerfile: Dockerfile
+    use: buildx
+    extra_files:
+      - packaging/docker-data
+    build_flag_templates:
+      - "--platform=linux/amd64"
+      - "--label=org.opencontainers.image.title=printerms-agent"
+      - "--label=org.opencontainers.image.version={{ .Version }}"
+      - "--label=org.opencontainers.image.source=https://github.com/PrinterMS/printerms-agent"
+  - id: arm64
+    goarch: arm64
+    image_templates:
+      - "ghcr.io/printerms/printerms-agent:{{ .Version }}-arm64"
+    dockerfile: Dockerfile
+    use: buildx
+    extra_files:
+      - packaging/docker-data
+    build_flag_templates:
+      - "--platform=linux/arm64"
+      - "--label=org.opencontainers.image.title=printerms-agent"
+      - "--label=org.opencontainers.image.version={{ .Version }}"
+      - "--label=org.opencontainers.image.source=https://github.com/PrinterMS/printerms-agent"
+
+docker_manifests:
+  - name_template: "ghcr.io/printerms/printerms-agent:{{ .Version }}"
+    image_templates:
+      - "ghcr.io/printerms/printerms-agent:{{ .Version }}-amd64"
+      - "ghcr.io/printerms/printerms-agent:{{ .Version }}-arm64"
+  - name_template: "ghcr.io/printerms/printerms-agent:latest"
+    image_templates:
+      - "ghcr.io/printerms/printerms-agent:{{ .Version }}-amd64"
+      - "ghcr.io/printerms/printerms-agent:{{ .Version }}-arm64"
+
+checksum:
+  name_template: checksums.txt
+
+sboms:
+  - artifacts: archive
+
+# ADR-0531
+signs:
+  - cmd: cosign
+    signature: "${artifact}.sig"
+    certificate: "${artifact}.pem"
+    args:
+      - sign-blob
+      - "--output-signature=${signature}"
+      - "--output-certificate=${certificate}"
+      - "--yes"
+      - "${artifact}"
+    artifacts: checksum
+    output: true
+
+docker_signs:
+  - cmd: cosign
+    args: ["sign", "--yes", "${artifact}"]
+    artifacts: manifests
+    output: true
+
+# ADR-0531
+snapshot:
+  version_template: "0.0.0-{{ .ShortCommit }}"
+
+# ADR-0531
+changelog:
+  use: git
+
+# ADR-0531
+release:
+  github:
+    owner: PrinterMS
+    name: printerms-agent
+  draft: true
+  replace_existing_draft: true
+  extra_files:
+    - glob: ./scripts/install.sh
+    - glob: "{{ .Env.PRINTERMS_UNSIGNED_SUMS }}"
+      name_template: unsigned-sha256sums.txt

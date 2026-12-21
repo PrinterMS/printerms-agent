@@ -1,0 +1,7 @@
+{
+  "AdministratorRequired": "This command requires administrator privileges. Run:\n    %s\n",
+  "Activated": "The agent is activated.",
+  "ResumeFailed": "Could not resume activation: %v\n",
+  "CodeUnavailable": "No activation code is available yet. Check that the PrinterMS Agent service is running and connected to the internet, then try again.",
+  "Expired": "The activation code has expired. Installation will stop and the agent files will be removed.\nAsk your PrinterMS administrator for a new installation invitation before trying again."
+}

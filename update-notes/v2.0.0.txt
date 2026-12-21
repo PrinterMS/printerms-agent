@@ -1,0 +1,12 @@
+A Canon imageRUNNER ADVANCE gépek külön jelentik a fekete-fehér és a színes számlálót, így a színes oldalak is számlázhatók.
+A fekete-fehér Ricoh gépek a teljes oldalszámot jelentik, a faxnyomtatásokkal együtt.
+Konica Minolta színes gépeken pontos a színes számláló, a bizhub C200 számlálói is kiadják a teljes oldalszámot.
+Brother gépeken újra nő a szkennelési számláló, a Pantum gépek nem küldenek többé hibás szkennelési számot.
+A fekete-fehér HP és Lexmark gépek a teljes oldalszámmal számlázhatók akkor is, ha a gyártói fekete számlálójuk eltér tőle.
+Xerox, Ricoh, Lexmark és Sharp gépeken a számláló nem változik két olvasás között, és egy nem egyértelmű érték helyett az ügynök nem küld másikat.
+Ha egy számlálóolvasás félbeszakad, az ügynök nem számláz egy másik számláló alapján.
+OKI gépeken pontosabb a számláló és a festékszint, Kyocera gépeken a típusnév.
+A nem válaszoló nyomtatók nem lassítják többé a lekérdezést.
+Az ügynök a frissítéseket és a lekérdezési szabályokat kvantumszámítógépekkel szemben is ellenálló aláírással ellenőrzi.
+Windows-on a telepítő szól, ha a tálcaikont vagy az állapot-parancsikont nem tudta létrehozni, az eltávolítás pedig nem jelez sikert, ha valami a gépen maradt.
+macOS-en az ügynökhöz legalább macOS 13 Ventura kell.

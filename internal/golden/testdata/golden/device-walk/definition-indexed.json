@@ -1,0 +1,434 @@
+{
+  "stats": {
+    "roots": 4,
+    "bindings": 77,
+    "redacted": 2,
+    "dropped": 3,
+    "duration_ms": 0,
+    "profile_version": 6
+  },
+  "fixture": {
+    "schema_version": 1,
+    "id": "golden-device-walk",
+    "evidence": {
+      "level": "field",
+      "captured_at": "2026-01-02T03:04:05Z",
+      "notes": "automatic redacted device walk, profile v6"
+    },
+    "device": {
+      "manufacturer": "ACME",
+      "model": "ACME Office 7000",
+      "firmware": "1.0",
+      "serial": "SANITIZED-1"
+    },
+    "scalars": null,
+    "walks": [
+      {
+        "root": "1.3.6.1.2.1.1",
+        "bindings": [
+          {
+            "oid": "1.3.6.1.2.1.1.1.0",
+            "type": "string",
+            "string": "ACME Office 7000"
+          },
+          {
+            "oid": "1.3.6.1.2.1.1.2.0",
+            "type": "oid",
+            "string": "1.3.6.1.4.1.55555.9"
+          },
+          {
+            "oid": "1.3.6.1.2.1.1.3.0",
+            "type": "integer",
+            "integer": 8911590
+          }
+        ]
+      },
+      {
+        "root": "1.3.6.1.2.1.25.3",
+        "bindings": [
+          {
+            "oid": "1.3.6.1.2.1.25.3.2.1.2.1",
+            "type": "oid",
+            "string": "1.3.6.1.2.1.25.3.1.5"
+          },
+          {
+            "oid": "1.3.6.1.2.1.25.3.2.1.3.1",
+            "type": "string",
+            "string": "ACME Office 7000"
+          },
+          {
+            "oid": "1.3.6.1.2.1.25.3.2.1.4.1",
+            "type": "oid",
+            "string": "1.3.6.1.4.1.55555.9"
+          },
+          {
+            "oid": "1.3.6.1.2.1.25.3.2.1.5.1",
+            "type": "integer",
+            "integer": 2
+          },
+          {
+            "oid": "1.3.6.1.2.1.25.3.5.1.1.1",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.25.3.5.1.2.1",
+            "type": "bytes_hex",
+            "bytes_hex": "00"
+          }
+        ]
+      },
+      {
+        "root": "1.3.6.1.2.1.43",
+        "bindings": [
+          {
+            "oid": "1.3.6.1.2.1.43.5.1.1.1.1",
+            "type": "integer",
+            "integer": 34
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.5.1.1.17.1",
+            "type": "string",
+            "string": "SANITIZED-1"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.10.2.1.3.1.1",
+            "type": "integer",
+            "integer": 7
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.10.2.1.4.1.1",
+            "type": "integer",
+            "integer": 50022
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.10.2.1.6.1.1",
+            "type": "integer",
+            "integer": 4
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.10.2.1.7.1.1",
+            "type": "integer",
+            "integer": 0
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.1",
+            "type": "integer",
+            "integer": 1
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.2",
+            "type": "integer",
+            "integer": 2
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.3",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.4",
+            "type": "integer",
+            "integer": 4
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.5",
+            "type": "integer",
+            "integer": 0
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.6",
+            "type": "integer",
+            "integer": 0
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.3.1.7",
+            "type": "integer",
+            "integer": 0
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.1",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.2",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.3",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.4",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.5",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.6",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.4.1.7",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.1",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.2",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.3",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.4",
+            "type": "integer",
+            "integer": 3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.5",
+            "type": "integer",
+            "integer": 9
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.6",
+            "type": "integer",
+            "integer": 4
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.5.1.7",
+            "type": "integer",
+            "integer": 15
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.1",
+            "type": "string",
+            "string": "Black Toner"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.2",
+            "type": "string",
+            "string": "Cyan Toner"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.3",
+            "type": "string",
+            "string": "Magenta Toner"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.4",
+            "type": "string",
+            "string": "Yellow Toner"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.5",
+            "type": "string",
+            "string": "Drum Unit"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.6",
+            "type": "string",
+            "string": "Waste Toner Box"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.6.1.7",
+            "type": "string",
+            "string": "Fuser Unit"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.1",
+            "type": "integer",
+            "integer": 19
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.2",
+            "type": "integer",
+            "integer": 19
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.3",
+            "type": "integer",
+            "integer": 13
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.4",
+            "type": "integer",
+            "integer": 7
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.5",
+            "type": "integer",
+            "integer": 7
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.6",
+            "type": "integer",
+            "integer": 19
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.7.1.7",
+            "type": "integer",
+            "integer": 19
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.1",
+            "type": "integer",
+            "integer": 100
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.2",
+            "type": "integer",
+            "integer": 100
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.3",
+            "type": "integer",
+            "integer": 3000
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.4",
+            "type": "integer",
+            "integer": 12000
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.5",
+            "type": "integer",
+            "integer": 60000
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.6",
+            "type": "integer",
+            "integer": -2
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.8.1.7",
+            "type": "integer",
+            "integer": 100
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.1",
+            "type": "integer",
+            "integer": 32
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.2",
+            "type": "integer",
+            "integer": 98
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.3",
+            "type": "integer",
+            "integer": 750
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.4",
+            "type": "integer",
+            "integer": 1200
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.5",
+            "type": "integer",
+            "integer": 45000
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.6",
+            "type": "integer",
+            "integer": -3
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.11.1.1.9.1.7",
+            "type": "integer",
+            "integer": -2
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.12.1.1.4.1.1",
+            "type": "string",
+            "string": "black"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.12.1.1.4.1.2",
+            "type": "string",
+            "string": "cyan"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.12.1.1.4.1.3",
+            "type": "string",
+            "string": "magenta"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.12.1.1.4.1.4",
+            "type": "string",
+            "string": "yellow"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.16.5.1.2.1.1",
+            "type": "string",
+            "string": "Ready"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.16.5.1.2.1.2",
+            "type": "string",
+            "string": "Energy Saver mode"
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.18.1.1.2.1.1",
+            "type": "integer",
+            "integer": 4
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.18.1.1.3.1.1",
+            "type": "integer",
+            "integer": 4
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.18.1.1.4.1.1",
+            "type": "integer",
+            "integer": 11
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.18.1.1.7.1.1",
+            "type": "integer",
+            "integer": 1101
+          },
+          {
+            "oid": "1.3.6.1.2.1.43.18.1.1.8.1.1",
+            "type": "string",
+            "string": "Toner low. Replace soon"
+          }
+        ]
+      },
+      {
+        "root": "1.3.6.1.4.1.2699.1.2",
+        "bindings": [
+          {
+            "oid": "1.3.6.1.4.1.2699.1.2.1.2.1.1.3.1",
+            "type": "string",
+            "string": "<bytes len=86 hmac=varies>"
+          },
+          {
+            "oid": "1.3.6.1.4.1.2699.1.2.1.2.1.1.4.1",
+            "type": "integer",
+            "integer": 2
+          }
+        ]
+      }
+    ],
+    "expected": {}
+  }
+}

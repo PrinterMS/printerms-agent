@@ -1,0 +1,9 @@
+A sorozatszámot nem adó nyomtatók már nem tűnnek el: azonosítatlan nyomtatóként látod őket a PrinterMS-ben.
+Az ügynök ismét megtalálja a Pantum nyomtatókat.
+A Samsung-motoros fekete-fehér gépek (Samsung M267x/287x, HP Laser MFP 131-138, Xerox B215) újra jelentik a festékszintet.
+Egy hibás adatot küldő nyomtató már nem akasztja meg a többi nyomtató számlálóinak beküldését.
+Alvó vagy kikapcsolt nyomtatónál a támogatási beolvasás nem hiúsul meg, az ügynök később újra megpróbálja.
+Biztonsági javítások a Windows-, macOS- és Linux-telepítőben és az automatikus frissítésben.
+Ha SNMPv3-at állítottál be, az ügynök nem vált át magától titkosítatlan v2c-re vagy v1-re. Csak v2c-t ismerő nyomtatóhoz add meg: "min_version": "v2c".
+A felhőből kapott keresési lista összesen legfeljebb 65 536 címet tartalmazhat.
+Kisebb az ügynök (Windowson kb. 2 MB-tal), és ritkábban fordul a szerverhez, ha nincs új adat.

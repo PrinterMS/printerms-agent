@@ -1,0 +1,28 @@
+{
+  "name": "printerms-agent-setup-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/check-messages.mjs && tsc && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "node scripts/check-messages.mjs && node --test scripts/test-messages.mjs && vitest run"
+  },
+  "dependencies": {
+    "lucide-react": "0.544.0",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "5.1.4",
+    "jsdom": "27.4.0",
+    "typescript": "5.9.3",
+    "vite": "7.3.6",
+    "vitest": "5.0.3"
+  },
+  "overrides": {
+    "esbuild": "0.28.1"
+  }
+}

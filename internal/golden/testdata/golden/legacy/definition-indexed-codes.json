@@ -1,0 +1,264 @@
+{
+  "baseline": {
+    "sys_object_id": "1.3.6.1.4.1.55555.9",
+    "sys_descr": "ACME Office 7000",
+    "manufacturer": "",
+    "model": "ACME Office 7000",
+    "firmware": "",
+    "serial": "SANITIZED-DEFINITION-INDEXED-0001",
+    "total_count": 50022,
+    "counter_unit": "impressions",
+    "uptime_seconds": 89115,
+    "printer_status": "idle",
+    "printer_status_available": true,
+    "error_bits": null,
+    "supplies": [
+      {
+        "description": "Black Toner",
+        "class": "toner",
+        "color": "Black",
+        "percent": 32,
+        "status": "ok",
+        "level_raw": 32,
+        "max_capacity": 100,
+        "unit": "percent"
+      },
+      {
+        "description": "Cyan Toner",
+        "class": "toner",
+        "color": "Cyan",
+        "percent": 98,
+        "status": "ok",
+        "level_raw": 98,
+        "max_capacity": 100,
+        "unit": "percent"
+      },
+      {
+        "description": "Magenta Toner",
+        "class": "toner",
+        "color": "Magenta",
+        "percent": 25,
+        "status": "ok",
+        "level_raw": 750,
+        "max_capacity": 3000,
+        "unit": "tenthsOfGrams"
+      },
+      {
+        "description": "Yellow Toner",
+        "class": "toner",
+        "color": "Yellow",
+        "percent": 10,
+        "status": "low",
+        "level_raw": 1200,
+        "max_capacity": 12000,
+        "unit": "impressions"
+      },
+      {
+        "description": "Drum Unit",
+        "class": "drum",
+        "color": "",
+        "percent": 75,
+        "status": "ok",
+        "level_raw": 45000,
+        "max_capacity": 60000,
+        "unit": "impressions"
+      },
+      {
+        "description": "Waste Toner Box",
+        "class": "waste",
+        "color": "",
+        "percent": null,
+        "status": "some",
+        "level_raw": null,
+        "max_capacity": null,
+        "unit": "percent"
+      },
+      {
+        "description": "Fuser Unit",
+        "class": "fuser",
+        "color": "",
+        "percent": null,
+        "status": "unknown",
+        "level_raw": null,
+        "max_capacity": 100,
+        "unit": "percent"
+      }
+    ]
+  },
+  "counters": {
+    "total": 50022,
+    "total_unit": "impressions",
+    "total_wrap_bits": 32,
+    "uptime_seconds": 89115
+  },
+  "marker_counter": {
+    "total": 50022,
+    "unit": "impressions"
+  },
+  "standard_serial": "SANITIZED-DEFINITION-INDEXED-0001",
+  "vendor_serial": "",
+  "defined_serial": "",
+  "vendor_counters": {
+    "supported": true,
+    "total": 52022,
+    "mono": 30000,
+    "color": 22022,
+    "print": null,
+    "copy": null,
+    "scan": 900,
+    "fax": null,
+    "scan_source": "remote:indexed-counter-table-v1",
+    "serial": "",
+    "model": "",
+    "total_includes_unsplit_pages": false,
+    "total_is_marker_life": false,
+    "split_withheld": false,
+    "color_withheld": false,
+    "total_withheld": false,
+    "has_split": true,
+    "split_reported": true,
+    "color_observed": true
+  },
+  "counter_selection_revision": 0,
+  "supplies": {
+    "color": {
+      "supplies": [
+        {
+          "description": "Black Toner",
+          "class": "toner",
+          "color": "black",
+          "percent": 70,
+          "status": "ok",
+          "level_raw": 70,
+          "max_capacity": null,
+          "unit": "percent"
+        },
+        {
+          "description": "Cyan Toner",
+          "class": "toner",
+          "color": "cyan",
+          "percent": 26,
+          "status": "ok",
+          "level_raw": 1530,
+          "max_capacity": 6000,
+          "unit": ""
+        },
+        {
+          "description": "Magenta Toner",
+          "class": "toner",
+          "color": "magenta",
+          "percent": 0,
+          "status": "out",
+          "level_raw": 0,
+          "max_capacity": 6000,
+          "unit": ""
+        },
+        {
+          "description": "Yellow Toner",
+          "class": "toner",
+          "color": "yellow",
+          "percent": 33,
+          "status": "ok",
+          "level_raw": 33,
+          "max_capacity": null,
+          "unit": "percent"
+        }
+      ],
+      "source": "vendor"
+    },
+    "monochrome": {
+      "supplies": [],
+      "source": "standard_fallback",
+      "error": "standard toner snapshot contradicts certified device color capability: toner rows \"Black Toner\"=\"Black\", \"Cyan Toner\"=\"Cyan\", \"Magenta Toner\"=\"Magenta\", \"Yellow Toner\"=\"Yellow\""
+    },
+    "unknown": {
+      "supplies": [
+        {
+          "description": "Black Toner",
+          "class": "toner",
+          "color": "black",
+          "percent": 70,
+          "status": "ok",
+          "level_raw": 70,
+          "max_capacity": null,
+          "unit": "percent"
+        },
+        {
+          "description": "Cyan Toner",
+          "class": "toner",
+          "color": "cyan",
+          "percent": 26,
+          "status": "ok",
+          "level_raw": 1530,
+          "max_capacity": 6000,
+          "unit": ""
+        },
+        {
+          "description": "Magenta Toner",
+          "class": "toner",
+          "color": "magenta",
+          "percent": 0,
+          "status": "out",
+          "level_raw": 0,
+          "max_capacity": 6000,
+          "unit": ""
+        },
+        {
+          "description": "Yellow Toner",
+          "class": "toner",
+          "color": "yellow",
+          "percent": 33,
+          "status": "ok",
+          "level_raw": 33,
+          "max_capacity": null,
+          "unit": "percent"
+        }
+      ],
+      "source": "vendor"
+    }
+  },
+  "status": {
+    "printer_status": "idle",
+    "error_bits": null,
+    "page_total": 50022,
+    "detected_error_state_available": true,
+    "console_text": "1204 / 30001",
+    "alerts": [
+      {
+        "index": "1.1",
+        "severity": 4,
+        "training": 4,
+        "group": 11,
+        "code": 1101,
+        "description": "Toner low. Replace soon"
+      }
+    ],
+    "alerts_complete": true,
+    "alerts_available": true,
+    "console_available": true,
+    "vendor_errors_available": true,
+    "vendor_faults": [
+      {
+        "key": "active.3",
+        "description": "1204"
+      },
+      {
+        "key": "active.9",
+        "description": "30001"
+      }
+    ]
+  },
+  "alerts": [
+    {
+      "index": "1.1",
+      "severity": 4,
+      "training": 4,
+      "group": 11,
+      "code": 1101,
+      "description": "Toner low. Replace soon"
+    }
+  ],
+  "alerts_complete": true,
+  "console_text": "",
+  "proven_monochrome_engine": false
+}

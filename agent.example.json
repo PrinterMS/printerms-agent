@@ -1,0 +1,46 @@
+{
+  "server_url": "https://api.printerms.com",
+  "allow_custom_server_url": false,
+  "proxy_url": "",
+  "strict_tls": false,
+  "server_spki_sha256": [],
+  "data_dir": "/var/lib/printerms-agent",
+  "log_file": "",
+  "updates": {
+    "mode": "automatic"
+  },
+  "cidrs": [
+    "192.168.1.0/24"
+  ],
+  "snmp": {
+    "communities": ["public"],
+    "v3": null,
+    "min_version": "v1",
+    "allow_weak_v3_crypto": false,
+    "timeout_seconds": 2,
+    "retries": 1
+  },
+  "ipp": {
+    "disabled": false,
+    "mdns_disabled": false,
+    "ipps_hosts": {}
+  },
+  "local_connector": {
+    "ipp_usb_enabled": false
+  },
+  "intervals": {
+    "counters_minutes": 1440,
+    "supplies_minutes": 1440,
+    "status_minutes": 15,
+    "heartbeat_minutes": 5,
+    "discovery_minutes": 30,
+    "timezone": "Europe/Budapest"
+  },
+  "discovery": {
+    "concurrency": 16,
+    "ws_discovery_enabled": false,
+    "scanless": false,
+    "probe_delay_ms": 50,
+    "max_hosts": 8192
+  }
+}

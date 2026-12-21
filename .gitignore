@@ -1,0 +1,9 @@
+# Local build and test files. A local config can hold an enrollment code, and agent-data/ holds a
+# device token and the outbox.
+/printerms-agent
+/printerms-agent.exe
+/agent.local.json
+/agent-data/
+/dist/
+# Windows VERSIONINFO resources, generated at build time.
+*.syso

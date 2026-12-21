@@ -1,0 +1,24 @@
+#!/bin/sh
+# shellcheck disable=SC2317 # shellcheck does not see that the sourced postinstall returns early
+# PrinterMS Agent macOS package: refuse an unsafe binary directory, then stop a running agent before
+# the payload replaces its binary. The device token, outbox and configuration are kept, exactly like a
+# re-run of install.sh (upgrade); postinstall moves an older root-collector layout to _printerms.
+set -eu
+
+# The helpers (and the binary and plist paths) live in postinstall, which Installer extracts next to
+# this script.
+# shellcheck source=postinstall
+PRINTERMS_PKG_FUNCTIONS_ONLY=1 . "$(dirname "$0")/postinstall"
+
+# Root LaunchDaemons (the update and decommission helpers) run the binary, so its directory must not
+# be writable by any other account. Refusing here changes nothing: the payload is not installed yet.
+refuse_unsafe_binary_directory
+
+if launchctl print system/com.printerms.agent.update 2>/dev/null | grep -q 'state = running'; then
+  echo "[printerms] A signed agent update is in progress. Retry the installation in a few minutes." >&2
+  exit 1
+fi
+if [ -f "$PLIST_PATH" ]; then
+  launchctl bootout system "$PLIST_PATH" 2>/dev/null || launchctl unload "$PLIST_PATH" 2>/dev/null || true
+fi
+exit 0

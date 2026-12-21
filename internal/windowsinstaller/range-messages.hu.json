@@ -1,0 +1,11 @@
+{
+  "Invalid": "érvénytelen IPv4-cím vagy tartomány: {item}",
+  "PrefixOutOfBounds": "a tartomány /{min} és /{max} között lehet: {item}",
+  "Reserved": "loopback (127.x.x.x), multicast (224.0.0.0/4), 0.x.x.x vagy 255.255.255.255 cím nem pásztázható: {item}",
+  "LinkLocal": "link-local (169.254.x.x) cím nem pásztázható: {item}",
+  "Metadata": "felhőszolgáltatói metaadat-cím (169.254.169.254, 100.100.100.200), vagy azt tartalmazó tartomány, nem pásztázható: {item}",
+  "Public": "nyilvános cím nem adható meg felhőből, csak a gép helyi agent.json cidrs listájában: {item}",
+  "TooMany": "legfeljebb {limit} IP-cím vagy tartomány adható meg",
+  "Guidance": "érvénytelen --ranges érték: {detail}. Példa: --ranges=10.20.0.0/24,10.20.1.15",
+  "Unknown": "érvénytelen --ranges érték: {detail}"
+}

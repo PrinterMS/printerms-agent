@@ -1,0 +1,280 @@
+#!/bin/sh
+# PrinterMS Agent macOS package.
+#
+# The signed and notarized package installs the binary to /usr/local/bin. This script then builds
+# exactly the layout install.sh builds on macOS: the collector LaunchDaemon runs as the hidden,
+# login-less _printerms account; agent.json stays root-owned (root:_printerms 0640 in a root:_printerms
+# 0750 directory); the collector's state lives in the Data subdirectory it owns (0700); a root update
+# helper and a root decommission helper (com.printerms.agent.decommission, watching AgentRuntime) are
+# installed next to it. A first install writes the configuration; an upgrade keeps it and the device
+# token, and an older root-collector install (from an earlier package or install.sh) has its state
+# moved into Data and handed to _printerms, like a re-run of install.sh.
+#
+# A package downloaded from an install link page is named PrinterMS-Agent-<TOKEN>.pkg; the token (from
+# the package's own file name) is handed to the agent through a private data-dir file so it joins
+# without an activation code. An untagged package activates with the usual code.
+#
+# The account, migration and config helpers exist only in install.sh: scripts/render-macos-pkg-scripts.sh
+# inlines them at the marker line below when the package is built.
+set -eu
+
+BIN_PATH=/usr/local/bin/printerms-agent
+CONFIG_DIR="/Library/Application Support/PrinterMS/Agent"
+DATA_DIR="$CONFIG_DIR/Data"
+PLIST_PATH=/Library/LaunchDaemons/com.printerms.agent.plist
+UPDATE_PLIST_PATH=/Library/LaunchDaemons/com.printerms.agent.update.plist
+DECOMMISSION_PLIST_PATH=/Library/LaunchDaemons/com.printerms.agent.decommission.plist
+DARWIN_UPDATE_ROOT="/Library/Application Support/PrinterMS/AgentUpdate"
+DARWIN_RUNTIME_DIR="/Library/Application Support/PrinterMS/AgentRuntime"
+DARWIN_SERVICE_USER=_printerms
+CONFIG_PATH="$CONFIG_DIR/agent.json"
+SERVER_URL="https://api.printerms.com"
+PRINTERMS_LANGUAGE=hu
+
+log() { printf '[printerms] %s\n' "$*"; }
+die() { printf '[printerms] ERROR: %s\n' "$*" >&2; exit 1; }
+
+# installer_message gives the install.sh helpers below the messages they print. The package log is
+# read by IT, so it is English only. Only literal formats reach printf; arguments remain data.
+installer_message() {
+  _message_key=$1
+  shift
+  case "$_message_key" in
+    existing_s_account_is_login_capable_refusing_to_reuse) _message_format='existing %s account is login-capable; refusing to reuse it.' ;;
+    existing_s_account_has_an_unexpected_primary_group) _message_format='existing %s account has an unexpected primary group.' ;;
+    macos_service_account_unavailable) _message_format='No free system ID (400-499) is left for the _printerms service account.' ;;
+    macos_state_move_failed) _message_format='The state file %s could not be moved into the agent'\''s Data directory; the agent was not started. Run the installer again.' ;;
+    configured_data_dir_is_not_a_dedicated_state_directory) _message_format='configured data_dir is not a dedicated state directory: %s' ;;
+    macos_custom_data_dir_unsupported) _message_format='The configured data_dir (%s) cannot be used on macOS: the agent runs under its own restricted account and keeps its state only in %s. Move the state files there, set that path as data_dir in agent.json, then run the installer again.' ;;
+    unsafe_binary_directory) _message_format='%s is writable by a non-root account (for example a Homebrew installation on an Intel Mac), so another program could replace the agent binary that the root PrinterMS helpers run. Make %s root-owned and not group- or world-writable (sudo chown root:wheel and chmod 755), or install the agent on another computer. Nothing was installed.' ;;
+    *) _message_format=$_message_key ;;
+  esac
+  # shellcheck disable=SC2059 # the format is one of the literals above
+  printf "$_message_format" "$@"
+}
+
+# package_install_token prints the install link token carried in the package file name, tolerating
+# the suffixes browsers add to repeated downloads (" (1)", "-1", "_1"). Untagged names print nothing.
+package_install_token() {
+  _package_name=$(basename "$1")
+  printf '%s' "$_package_name" |
+    LC_ALL=C sed -nE 's/^[Pp][Rr][Ii][Nn][Tt][Ee][Rr][Mm][Ss]-[Aa][Gg][Ee][Nn][Tt]-([A-Za-z2-7]{26})([[:space:]]*\([0-9]{1,3}\)|[-_][0-9]{1,3})?\.[Pp][Kk][Gg]$/\1/p' |
+    tr '[:lower:]' '[:upper:]'
+}
+
+# path_owner_group_mode prints "UID GID MODE" (octal permission bits) of PATH itself, never of a
+# symlink target: GNU stat first (Linux test runners), then BSD stat (macOS).
+path_owner_group_mode() {
+  stat -c '%u %g %a' -- "$1" 2>/dev/null || stat -f '%u %g %Lp' -- "$1" 2>/dev/null
+}
+
+# unsafe_binary_directory prints the first existing directory from DIR up to / that a non-root
+# account could use to replace a file inside it: a symlink, a directory not owned by root, one that is
+# world-writable, or one that is group-writable by a group other than wheel (GID 0). Homebrew on an
+# Intel Mac owns /usr/local/bin, for example. A missing directory is skipped: Installer creates it as
+# root. It prints nothing and succeeds when every directory is root-only.
+unsafe_binary_directory() {
+  _check_dir=$1
+  while :; do
+    if [ -L "$_check_dir" ]; then
+      printf '%s' "$_check_dir"
+      return 0
+    fi
+    if [ -d "$_check_dir" ]; then
+      _check_stat=$(path_owner_group_mode "$_check_dir") || { printf '%s' "$_check_dir"; return 0; }
+      # shellcheck disable=SC2086 # split "UID GID MODE"
+      set -- $_check_stat
+      _check_mode=$((0$3))
+      if [ "$1" != 0 ] || [ $((_check_mode & 2)) -ne 0 ] || { [ $((_check_mode & 16)) -ne 0 ] && [ "$2" != 0 ]; }; then
+        printf '%s' "$_check_dir"
+        return 0
+      fi
+    fi
+    [ "$_check_dir" != / ] || return 0
+    _check_dir=$(dirname "$_check_dir")
+  done
+}
+
+# refuse_unsafe_binary_directory stops the installation when the binary's directory is not root-only.
+refuse_unsafe_binary_directory() {
+  _unsafe_dir=$(unsafe_binary_directory "$(dirname "$BIN_PATH")")
+  [ -z "$_unsafe_dir" ] || die "$(installer_message unsafe_binary_directory "$_unsafe_dir" "$_unsafe_dir")"
+}
+
+__PRINTERMS_DARWIN_HELPERS_FROM_INSTALL_SH__
+
+# Tests and preinstall source the rendered file with PRINTERMS_PKG_FUNCTIONS_ONLY=1 for the helpers above.
+# A shell that cannot return from a sourced file stops instead of installing from preinstall.
+if [ "${PRINTERMS_PKG_FUNCTIONS_ONLY:-}" = 1 ]; then
+  return 0 2>/dev/null
+  # shellcheck disable=SC2317 # reached only where return is not allowed
+  exit 1
+fi
+
+# A refusal before the layout changes brings back the collector preinstall stopped, so a refused
+# upgrade leaves the existing installation running.
+RESTART_ON_REFUSAL=1
+# shellcheck disable=SC2329 # invoked by the EXIT trap
+restart_previous_service() {
+  _exit_status=$?
+  if [ "$_exit_status" -ne 0 ] && [ "$RESTART_ON_REFUSAL" = 1 ] && [ -f "$PLIST_PATH" ]; then
+    launchctl bootstrap system "$PLIST_PATH" 2>/dev/null || launchctl load "$PLIST_PATH" 2>/dev/null || true
+  fi
+  exit "$_exit_status"
+}
+trap restart_previous_service EXIT
+
+# preinstall already refused an unsafe directory; check again in case it changed in between.
+refuse_unsafe_binary_directory
+[ -x "$BIN_PATH" ] || die "the agent binary is missing from the package payload"
+"$BIN_PATH" --version >/dev/null || die "the installed agent binary does not run"
+
+# Resolve the preserved state before changing anything. The macOS collector keeps its state in Data,
+# the one directory its account owns. An older install kept it next to agent.json and is migrated
+# below; any other data_dir is left to IT.
+RUNTIME_DATA_DIR="$DATA_DIR"
+if [ -f "$CONFIG_PATH" ]; then
+  RUNTIME_DATA_DIR=$(DCA_SERVER_URL='' DCA_ENROLLMENT_CODE='' DCA_DATA_DIR='' DCA_TIMEZONE='' DCA_RUNTIME_MODE='' DCA_UPDATE_MODE='' DCA_CIDRS='' DCA_INSTALL_TOKEN='' \
+    "$BIN_PATH" --config "$CONFIG_PATH" --print-data-dir) || die "the existing configuration is invalid"
+fi
+case "$RUNTIME_DATA_DIR" in
+  "$CONFIG_DIR"|"$DATA_DIR") ;;
+  *) die "$(installer_message macos_custom_data_dir_unsupported "$RUNTIME_DATA_DIR" "$DATA_DIR")" ;;
+esac
+ensure_darwin_service_account
+
+# agent.json stays root-owned in CONFIG_DIR and the _printerms collector keeps its state in DATA_DIR
+# (CONFIG_DIR/Data). The config directory is root-only while an older install's state is handed to
+# _printerms and moved into Data, so nothing the collector account controls is re-owned or followed;
+# it opens to the _printerms group once agent.json is final (below).
+RESTART_ON_REFUSAL=0
+install -d -o root -g wheel -m 700 "$CONFIG_DIR"
+own_darwin_state "$CONFIG_DIR"
+install -d -o _printerms -g _printerms -m 700 "$DATA_DIR"
+migrate_darwin_state "$CONFIG_DIR" "$DATA_DIR"
+RUNTIME_DATA_DIR="$DATA_DIR"
+
+# The install link token belongs to _printerms, which reads and deletes it (install.sh
+# hand_over_install_token). An already activated agent ignores the token.
+INSTALL_TOKEN=$(package_install_token "${PACKAGE_PATH:-${1:-}}")
+if [ -n "$INSTALL_TOKEN" ] && [ ! -s "$RUNTIME_DATA_DIR/device_token" ]; then
+  log "install link detected: the agent connects without an activation code"
+  _token_tmp=$(mktemp "$RUNTIME_DATA_DIR/.install-token.XXXXXX")
+  printf '%s\n' "$INSTALL_TOKEN" > "$_token_tmp"
+  chmod 600 "$_token_tmp"
+  chown _printerms:_printerms "$_token_tmp"
+  mv -f "$_token_tmp" "$RUNTIME_DATA_DIR/install-token"
+fi
+
+# A new config names its update mode like install.sh does: automatic follows the organization or
+# network setting in PrinterMS. An upgrade keeps the existing config, and with it any IT restriction.
+if [ ! -f "$CONFIG_PATH" ]; then
+  log "writing $CONFIG_PATH"
+  _config_tmp=$(mktemp "$CONFIG_DIR/.agent.json.XXXXXX")
+  cat > "$_config_tmp" <<EOF
+{
+  "server_url": "$SERVER_URL",
+  "enrollment_code": "",
+  "installation_ticket": "",
+  "data_dir": "$DATA_DIR",
+  "updates": { "mode": "automatic" },
+  "snmp": { "communities": ["public"], "timeout_seconds": 2, "retries": 1 },
+  "discovery": { "concurrency": 64, "max_hosts": 8192 }
+}
+EOF
+  chmod 640 "$_config_tmp"
+  mv -f "$_config_tmp" "$CONFIG_PATH"
+fi
+
+# agent.json is final: root-owned, readable by the _printerms group, writable by root only.
+set_config_data_dir "$CONFIG_PATH" "$DATA_DIR"
+chown root:_printerms "$CONFIG_DIR" "$CONFIG_PATH"
+chmod 750 "$CONFIG_DIR"
+chmod 640 "$CONFIG_PATH"
+
+log "installing launchd daemon ..."
+# Root-only: rollback copies, the staged update candidate and the root helpers' stderr logs. The
+# helpers never write into a directory the collector account controls.
+mkdir -p "$DARWIN_UPDATE_ROOT"
+chown root:wheel "$DARWIN_UPDATE_ROOT"
+chmod 700 "$DARWIN_UPDATE_ROOT"
+# The collector's private request directory for the root decommission helper; stale markers of an
+# interrupted request are cleared.
+install -d -o _printerms -g _printerms -m 700 "$DARWIN_RUNTIME_DIR"
+rm -f "$DARWIN_RUNTIME_DIR/decommission.request" "$DARWIN_RUNTIME_DIR/decommission.commit.pending" \
+  "$DARWIN_RUNTIME_DIR/decommission.commit" "$DARWIN_RUNTIME_DIR/decommission.accepted"
+  cat > "$PLIST_PATH" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.printerms.agent</string>
+  <key>UserName</key><string>$DARWIN_SERVICE_USER</string>
+  <key>GroupName</key><string>$DARWIN_SERVICE_USER</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>$BIN_PATH</string>
+    <string>--config</string>
+    <string>$CONFIG_PATH</string>
+  </array>
+  <key>EnvironmentVariables</key>
+  <dict><key>PRINTERMS_LANGUAGE</key><string>$PRINTERMS_LANGUAGE</string></dict>
+  <key>Umask</key><integer>63</integer>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <!-- Separate file: the agent's own rotating logger owns agent.log, and rotation would fight a
+       launchd redirect into the same file. This one only catches panics/stderr. -->
+  <key>StandardErrorPath</key><string>$DATA_DIR/agent.stderr.log</string>
+</dict>
+</plist>
+EOF
+  cat > "$UPDATE_PLIST_PATH" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.printerms.agent.update</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>$BIN_PATH</string>
+    <string>--config</string>
+    <string>$CONFIG_PATH</string>
+    <string>--privileged-update-helper</string>
+  </array>
+  <key>WatchPaths</key>
+  <array><string>$RUNTIME_DATA_DIR/update.request</string></array>
+  <key>ProcessType</key><string>Background</string>
+  <key>ThrottleInterval</key><integer>10</integer>
+  <key>StandardErrorPath</key><string>$DARWIN_UPDATE_ROOT/update-helper.stderr.log</string>
+</dict>
+</plist>
+EOF
+  cat > "$DECOMMISSION_PLIST_PATH" <<EOF
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.printerms.agent.decommission</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>$BIN_PATH</string>
+    <string>--config</string>
+    <string>$CONFIG_PATH</string>
+    <string>--privileged-decommission-helper</string>
+  </array>
+  <key>WatchPaths</key>
+  <array><string>$DARWIN_RUNTIME_DIR/decommission.request</string></array>
+  <key>ProcessType</key><string>Background</string>
+  <key>ThrottleInterval</key><integer>1</integer>
+  <key>StandardErrorPath</key><string>$DARWIN_UPDATE_ROOT/decommission-helper.stderr.log</string>
+</dict>
+</plist>
+EOF
+  chmod 644 "$PLIST_PATH" "$UPDATE_PLIST_PATH" "$DECOMMISSION_PLIST_PATH"
+launchctl bootout system/com.printerms.agent.update 2>/dev/null || true
+launchctl bootout system/com.printerms.agent.decommission 2>/dev/null || true
+launchctl bootstrap system "$UPDATE_PLIST_PATH"
+launchctl bootstrap system "$DECOMMISSION_PLIST_PATH"
+launchctl bootstrap system "$PLIST_PATH" 2>/dev/null || launchctl load "$PLIST_PATH"
+log "done. The agent is running as com.printerms.agent (account _printerms)."
+exit 0

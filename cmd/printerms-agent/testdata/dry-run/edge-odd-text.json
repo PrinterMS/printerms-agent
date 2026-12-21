@@ -1,0 +1,1961 @@
+{
+  "boundary_version": 1,
+  "labels": [
+    {
+      "evidence_label": {
+        "s": "Black Toner"
+      },
+      "field": "supply_name",
+      "original": "Black Toner",
+      "sent": "Black Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Cyan Toner"
+      },
+      "field": "supply_name",
+      "original": "Cyan Toner",
+      "sent": "Cyan Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Magenta Toner"
+      },
+      "field": "supply_name",
+      "original": "Magenta Toner",
+      "sent": "Magenta Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Yellow Toner"
+      },
+      "field": "supply_name",
+      "original": "Yellow Toner",
+      "sent": "Yellow Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Drum Unit"
+      },
+      "field": "supply_name",
+      "original": "Drum Unit",
+      "sent": "Drum Unit"
+    },
+    {
+      "evidence_label": {
+        "s": "Waste Toner Box"
+      },
+      "field": "supply_name",
+      "original": "Waste Toner Box",
+      "sent": "Waste Toner Box"
+    },
+    {
+      "evidence_label": {
+        "s": "Fuser Unit"
+      },
+      "field": "supply_name",
+      "original": "Fuser Unit",
+      "sent": "Fuser Unit"
+    },
+    {
+      "field": "status_detail",
+      "original": "Line 1 of the console, which is long / Line 2 of the console, which is long / Line 3 of the console, which is long / Line 4 of the console, which is long / Line 5 of the console, which is long / Line 6 of the console, which is long / Line 7",
+      "sent": "Line 1 of the console, which is long / Line 2 of the console, which is long / Line 3 of the console, which is long / Line 4 of the console, which is long / Line 5 of the console, which is long / Line 6 of the console, which is long / Line 7",
+      "withheld": true
+    },
+    {
+      "evidence_label": {
+        "h": "dwrhwtkzwkxupxas4eplebmwxp",
+        "n": 25,
+        "shape": "Aa a a a a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Paper jam át a hátlapon",
+      "sent": "Paper jam át a hátlapon"
+    },
+    {
+      "evidence_label": {
+        "h": "toslhfuzbv7lotcr3aev5xafsz",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 1 empty",
+      "sent": "Tray 1 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "7jhwszbz55qb76ke6gz6vs45yi",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 2 empty",
+      "sent": "Tray 2 empty"
+    },
+    {
+      "field": "status_alert[printer_mib]",
+      "original": "Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B an",
+      "sent": "Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B an",
+      "withheld": true
+    },
+    {
+      "evidence_label": {
+        "h": "uksfrxobeefaixqnpqxjejpltl",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 4 empty",
+      "sent": "Tray 4 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "scurweu62yqalhs3ckqj3rfycv",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 5 empty",
+      "sent": "Tray 5 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "lkkocjaneq2hzpwesryxosgrxx",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 7 empty",
+      "sent": "Tray 7 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "tt5ma66mgohcbkq5j4jgzv5jsr",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 8 empty",
+      "sent": "Tray 8 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "4zv2x43zchuziixxrnvqzz6oy4",
+        "n": 12,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 9 empty",
+      "sent": "Tray 9 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "fbnjgywiwhxy4fiauc2lvtwahe",
+        "n": 13,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 10 empty",
+      "sent": "Tray 10 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "xj7ol43h5t4qbsen2bkhb5zf7w",
+        "n": 13,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 11 empty",
+      "sent": "Tray 11 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "4hhftwuvimlsbpfedjxoz7dpsd",
+        "n": 13,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 12 empty",
+      "sent": "Tray 12 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "dnmjaohwyfdsin7tggpphmdasd",
+        "n": 13,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 13 empty",
+      "sent": "Tray 13 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "wn4qzibhyyr6z2hovx57mocmbc",
+        "n": 13,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 14 empty",
+      "sent": "Tray 14 empty"
+    },
+    {
+      "evidence_label": {
+        "h": "rr46tbpvilto7joz4iyw6ediud",
+        "n": 13,
+        "shape": "Aa 9 a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Tray 15 empty",
+      "sent": "Tray 15 empty"
+    },
+    {
+      "evidence_label": {
+        "s": "Black Toner"
+      },
+      "field": "evidence_label",
+      "original": "Black Toner",
+      "sent": "Black Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Cyan Toner"
+      },
+      "field": "evidence_label",
+      "original": "Cyan Toner",
+      "sent": "Cyan Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Drum Unit"
+      },
+      "field": "evidence_label",
+      "original": "Drum Unit",
+      "sent": "Drum Unit"
+    },
+    {
+      "evidence_label": {
+        "s": "Fuser Unit"
+      },
+      "field": "evidence_label",
+      "original": "Fuser Unit",
+      "sent": "Fuser Unit"
+    },
+    {
+      "evidence_label": {
+        "s": "Magenta Toner"
+      },
+      "field": "evidence_label",
+      "original": "Magenta Toner",
+      "sent": "Magenta Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Waste Toner Box"
+      },
+      "field": "evidence_label",
+      "original": "Waste Toner Box",
+      "sent": "Waste Toner Box"
+    },
+    {
+      "evidence_label": {
+        "s": "Yellow Toner"
+      },
+      "field": "evidence_label",
+      "original": "Yellow Toner",
+      "sent": "Yellow Toner"
+    },
+    {
+      "evidence_label": {
+        "h": "yn3knl4i5zt3ebj3oagyshousr",
+        "n": 7,
+        "shape": "a"
+      },
+      "field": "evidence_label",
+      "original": "warning",
+      "sent": "yn3knl4i5zt3ebj3oagyshousr"
+    }
+  ],
+  "notice": "Local dry run: nothing was sent to PrinterMS. Each request below is the exact body the agent would send.",
+  "printers": 1,
+  "requests": [
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "heartbeat",
+        "captured_at": "0001-01-01T00:00:00Z",
+        "health": {
+          "boundary_version": 1,
+          "collection_channels": [
+            "snmp",
+            "web"
+          ],
+          "collection_flags": {
+            "enterprise_subtree": true,
+            "labels": true,
+            "report_printer_address": true,
+            "survey": true
+          },
+          "command_delivery_protocol": 1,
+          "counter_interval_min_minutes": 60,
+          "device_count": 1,
+          "device_walk_protocol": 1,
+          "discovery_state": "pending",
+          "evidence_outbox_full": false,
+          "evidence_plan_rejected": 0,
+          "evidence_protocol": 1,
+          "ledger_state": "on",
+          "out_of_scope_devices": 0,
+          "outbox_capacity_reached": false,
+          "outbox_dead_letter_batches": 0,
+          "outbox_pending_batches": 6,
+          "outbox_stored_bytes": "varies",
+          "rejected_cidrs_unparsed": 0,
+          "scan_range_policy": "open",
+          "security_protocol": 1,
+          "self_update_supported": false,
+          "snmp_min_version": "v1",
+          "snmp_weak_v3_crypto": false,
+          "token_storage": "file",
+          "unidentified_printer_protocol": 1,
+          "update_mode": "approval",
+          "work_assignment_protocol": 1
+        },
+        "kind": "heartbeat",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-1",
+        "captured_at": "varies",
+        "counters": [
+          {
+            "captured_at": "varies",
+            "counter_rule": "builtin:builtin:auto:mono=false",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "total": 70000,
+            "total_unit": "impressions",
+            "uptime_sec": 90103
+          }
+        ],
+        "kind": "counters",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-2",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "metric": "counter",
+            "reason": "available",
+            "source": "standard_mib",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-3",
+        "captured_at": "varies",
+        "kind": "supplies",
+        "platform": "varies",
+        "supplies": [
+          {
+            "captured_at": "varies",
+            "color": "Black",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "level_pct": 88,
+            "level_raw": 88,
+            "max_capacity": 100,
+            "status": "ok",
+            "supply_class": "toner",
+            "supply_name": "Black Toner",
+            "unit": "percent"
+          },
+          {
+            "captured_at": "varies",
+            "color": "Cyan",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "level_pct": 53,
+            "level_raw": 53,
+            "max_capacity": 100,
+            "status": "ok",
+            "supply_class": "toner",
+            "supply_name": "Cyan Toner",
+            "unit": "percent"
+          },
+          {
+            "captured_at": "varies",
+            "color": "Magenta",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "level_pct": 25,
+            "level_raw": 750,
+            "max_capacity": 3000,
+            "status": "ok",
+            "supply_class": "toner",
+            "supply_name": "Magenta Toner",
+            "unit": "tenthsOfGrams"
+          },
+          {
+            "captured_at": "varies",
+            "color": "Yellow",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "level_pct": 10,
+            "level_raw": 1200,
+            "max_capacity": 12000,
+            "status": "low",
+            "supply_class": "toner",
+            "supply_name": "Yellow Toner",
+            "unit": "impressions"
+          },
+          {
+            "captured_at": "varies",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "level_pct": 75,
+            "level_raw": 45000,
+            "max_capacity": 60000,
+            "status": "ok",
+            "supply_class": "drum",
+            "supply_name": "Drum Unit",
+            "unit": "impressions"
+          },
+          {
+            "captured_at": "varies",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "status": "some",
+            "supply_class": "waste",
+            "supply_name": "Waste Toner Box",
+            "unit": "percent"
+          },
+          {
+            "captured_at": "varies",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "max_capacity": 100,
+            "status": "unknown",
+            "supply_class": "fuser",
+            "supply_name": "Fuser Unit",
+            "unit": "percent"
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-4",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "metric": "toner",
+            "reason": "available",
+            "source": "standard_mib",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-5",
+        "captured_at": "varies",
+        "kind": "status",
+        "platform": "varies",
+        "statuses": [
+          {
+            "alerts": [
+              {
+                "code": 8,
+                "description": "Paper jam át a hátlapon",
+                "group": 8,
+                "index": "1.18",
+                "severity": 3,
+                "source": "printer_mib",
+                "training": 5
+              },
+              {
+                "code": 801,
+                "description": "Tray 1 empty",
+                "group": 8,
+                "index": "1.1",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 802,
+                "description": "Tray 2 empty",
+                "group": 8,
+                "index": "1.2",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 803,
+                "description": "Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B and remove the paper. Paper jam in the duplex unit, open cover B an",
+                "group": 8,
+                "index": "1.3",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 804,
+                "description": "Tray 4 empty",
+                "group": 8,
+                "index": "1.4",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 805,
+                "description": "Tray 5 empty",
+                "group": 8,
+                "index": "1.5",
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 806,
+                "group": 8,
+                "index": "1.6",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 807,
+                "description": "Tray 7 empty",
+                "group": 8,
+                "index": "1.7",
+                "severity": 4,
+                "source": "printer_mib"
+              },
+              {
+                "code": 808,
+                "description": "Tray 8 empty",
+                "group": 8,
+                "index": "1.8",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 809,
+                "description": "Tray 9 empty",
+                "group": 8,
+                "index": "1.9",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 810,
+                "description": "Tray 10 empty",
+                "group": 8,
+                "index": "1.10",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 811,
+                "description": "Tray 11 empty",
+                "group": 8,
+                "index": "1.11",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 812,
+                "description": "Tray 12 empty",
+                "group": 8,
+                "index": "1.12",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 813,
+                "description": "Tray 13 empty",
+                "group": 8,
+                "index": "1.13",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 814,
+                "description": "Tray 14 empty",
+                "group": 8,
+                "index": "1.14",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              },
+              {
+                "code": 815,
+                "description": "Tray 15 empty",
+                "group": 8,
+                "index": "1.15",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              }
+            ],
+            "captured_at": "varies",
+            "detail": "Line 1 of the console, which is long / Line 2 of the console, which is long / Line 3 of the console, which is long / Line 4 of the console, which is long / Line 5 of the console, which is long / Line 6 of the console, which is long / Line 7",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "page_count_total": 70000
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-6",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "ip": "192.0.2.10",
+              "model": "Nyomtat <b>&amp",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "metric": "errors",
+            "reason": "alert_table_truncated",
+            "source": "combined",
+            "state": "partial"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-7",
+        "captured_at": "varies",
+        "evidence": [
+          {
+            "boundary": 1,
+            "channels": [
+              "snmp"
+            ],
+            "device": {
+              "ip": "192.0.2.10",
+              "serial": "SANITIZED-EDGE-ODD"
+            },
+            "manifest": "sha256:2f28aa1eacfd4dc670928f00243619883ca05e7df7abdb38ca7537a3915f207b",
+            "mode": "survey",
+            "parser": 1,
+            "snapshot": {
+              "captured_at": "varies",
+              "coverage": [
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.1",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.25.3",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.43",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.2699.1.2",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.99999",
+                  "s": "skipped",
+                  "src": "pen_sys"
+                }
+              ],
+              "identity": {
+                "aliases": [],
+                "pen_hr": [
+                  99999
+                ],
+                "pen_sys": 99999,
+                "sys_object_id": "1.3.6.1.4.1.99999.3"
+              },
+              "snmp": [
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.1.0",
+                  "s": "Irodai nyomtató árvíztűrő Šž",
+                  "t": "id"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.1.2.0",
+                  "s": "1.3.6.1.4.1.99999.3",
+                  "t": "oid"
+                },
+                {
+                  "a": "i",
+                  "i": 9010350,
+                  "o": "1.3.6.1.2.1.1.3.0",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.4.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.5.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.6.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.25.3.2.1.2.1",
+                  "s": "1.3.6.1.2.1.25.3.1.5",
+                  "t": "oid"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.25.3.2.1.3.1",
+                  "s": "Nyomtató <b>&amp;</b> \"quoted\"",
+                  "t": "id"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.25.3.2.1.4.1",
+                  "s": "1.3.6.1.4.1.99999.3",
+                  "t": "oid"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.2.1.25.3.2.1.5.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.25.3.5.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.25.3.5.1.2.1",
+                  "s": "00",
+                  "t": "hex"
+                },
+                {
+                  "a": "i",
+                  "i": 42,
+                  "o": "1.3.6.1.2.1.43.5.1.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.5.1.1.17.1",
+                  "s": "SANITIZED-EDGE-ODD",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.10.2.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 70000,
+                  "o": "1.3.6.1.2.1.43.10.2.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.10.2.1.6.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.10.2.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 9,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 15,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Black Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.1",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Cyan Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.2",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Magenta Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.3",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Yellow Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.4",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Drum Unit"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.5",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Waste Toner Box"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.6",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Fuser Unit"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.7",
+                  "t": "lbl"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 13,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 12000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 60000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": -2,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 88,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 53,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 750,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1200,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 45000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": -3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": -2,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.2",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.3",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.4",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.2",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.3",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.4",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.5",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.6",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.7",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.8",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.9",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.10",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.8",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.9",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.10",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.11",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.12",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.13",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.14",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.15",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.16",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.17",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.18",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.19",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 5,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.20",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.21",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "h": "yn3knl4i5zt3ebj3oagyshousr",
+                    "n": 7,
+                    "shape": "a"
+                  },
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.7",
+                  "t": "lbl"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.8",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.9",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.10",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.11",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.12",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.13",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.14",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.15",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.16",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.17",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 5,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.18",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.19",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 6,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.20",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.21",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.8",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.9",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.10",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.11",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.12",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.13",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.14",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.15",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.16",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.17",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.18",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.19",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 13,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.20",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.21",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 5,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.22",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 801,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 802,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 803,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 804,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 805,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 806,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 807,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 808,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.8",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 809,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.9",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 810,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.10",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 811,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.11",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 812,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.12",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 813,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.13",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 814,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.14",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 815,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.15",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 816,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.16",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 817,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.17",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 8,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.18",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 819,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.19",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1102,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.20",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.21",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.2",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.3",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.4",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.5",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.7",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.8",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.9",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "10"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.10",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "11"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.11",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "12"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.12",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "13"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.13",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "14"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.14",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "15"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.15",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "16"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.16",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "17"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.17",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.18",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.19",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "c": [
+                    "20"
+                  ],
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.20",
+                  "t": "code"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.21",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "i",
+                  "i": 1,
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.22",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.2699.1.2.1.2.1.1.3.1",
+                  "s": "MFG:Unknown;MDL:Office Printer;CMD:PCL,PJL,POSTSCRIPT;CLS:PRINTER;",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.4.1.2699.1.2.1.2.1.1.4.1",
+                  "t": "int"
+                }
+              ],
+              "stable": true
+            }
+          }
+        ],
+        "kind": "evidence",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    }
+  ]
+}

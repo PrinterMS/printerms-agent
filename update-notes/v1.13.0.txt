@@ -1,0 +1,4 @@
+A Pantum nyomtatók a valódi számlálóállást jelentik 0 helyett, és a szkennelések számát is beküldik.
+A Windows-telepítő ablaka nem akad el többé az Edge adatmappa-hibájával; ha a modern ablak nem tölt be, a telepítő egyszerűbb ablakra vált.
+Ha bezárod a PowerShell-ablakot az aktiválási kód közben, a telepítő nem fut tovább a háttérben; a parancs újbóli futtatása folytatja az aktiválást.
+A tálcaikon a letöltőoldali PowerShell-paranccsal végzett telepítés után azonnal elindul.

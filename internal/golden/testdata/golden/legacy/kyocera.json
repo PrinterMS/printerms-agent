@@ -1,0 +1,315 @@
+{
+  "baseline": {
+    "sys_object_id": "1.3.6.1.4.1.1347.41",
+    "sys_descr": "KYOCERA Document Solutions Printing System",
+    "manufacturer": "Kyocera",
+    "model": "TASKalfa 2554ci",
+    "firmware": "2V4_S000.002.271",
+    "serial": "SANITIZED-KYOCERA-0001",
+    "total_count": 312800,
+    "counter_unit": "impressions",
+    "uptime_seconds": 86646,
+    "printer_status": "idle",
+    "printer_status_available": true,
+    "error_bits": null,
+    "supplies": [
+      {
+        "description": "Black Toner",
+        "class": "toner",
+        "color": "Black",
+        "percent": 94,
+        "status": "ok",
+        "level_raw": 94,
+        "max_capacity": 100,
+        "unit": "percent"
+      },
+      {
+        "description": "Cyan Toner",
+        "class": "toner",
+        "color": "Cyan",
+        "percent": 59,
+        "status": "ok",
+        "level_raw": 59,
+        "max_capacity": 100,
+        "unit": "percent"
+      },
+      {
+        "description": "Magenta Toner",
+        "class": "toner",
+        "color": "Magenta",
+        "percent": 25,
+        "status": "ok",
+        "level_raw": 750,
+        "max_capacity": 3000,
+        "unit": "tenthsOfGrams"
+      },
+      {
+        "description": "Yellow Toner",
+        "class": "toner",
+        "color": "Yellow",
+        "percent": 10,
+        "status": "low",
+        "level_raw": 1200,
+        "max_capacity": 12000,
+        "unit": "impressions"
+      },
+      {
+        "description": "Drum Unit",
+        "class": "drum",
+        "color": "",
+        "percent": 75,
+        "status": "ok",
+        "level_raw": 45000,
+        "max_capacity": 60000,
+        "unit": "impressions"
+      },
+      {
+        "description": "Waste Toner Box",
+        "class": "waste",
+        "color": "",
+        "percent": null,
+        "status": "some",
+        "level_raw": null,
+        "max_capacity": null,
+        "unit": "percent"
+      },
+      {
+        "description": "Fuser Unit",
+        "class": "fuser",
+        "color": "",
+        "percent": null,
+        "status": "unknown",
+        "level_raw": null,
+        "max_capacity": 100,
+        "unit": "percent"
+      }
+    ]
+  },
+  "counters": {
+    "total": 312800,
+    "total_unit": "impressions",
+    "total_wrap_bits": 32,
+    "uptime_seconds": 86646
+  },
+  "marker_counter": {
+    "total": 312800,
+    "unit": "impressions"
+  },
+  "standard_serial": "SANITIZED-KYOCERA-0001",
+  "vendor_serial": "",
+  "defined_serial": "",
+  "vendor_counters": {
+    "supported": true,
+    "total": 312800,
+    "mono": 210000,
+    "color": 102800,
+    "print": null,
+    "copy": null,
+    "scan": 7700,
+    "fax": null,
+    "scan_source": "builtin:kyocera",
+    "serial": "",
+    "model": "TASKalfa 2554ci",
+    "total_includes_unsplit_pages": false,
+    "total_is_marker_life": false,
+    "split_withheld": false,
+    "color_withheld": false,
+    "total_withheld": false,
+    "has_split": true,
+    "split_reported": true,
+    "color_observed": true
+  },
+  "counter_selection_revision": 0,
+  "supplies": {
+    "color": {
+      "supplies": [
+        {
+          "description": "Black Toner",
+          "class": "toner",
+          "color": "Black",
+          "percent": 94,
+          "status": "ok",
+          "level_raw": 94,
+          "max_capacity": 100,
+          "unit": "percent"
+        },
+        {
+          "description": "Cyan Toner",
+          "class": "toner",
+          "color": "Cyan",
+          "percent": 59,
+          "status": "ok",
+          "level_raw": 59,
+          "max_capacity": 100,
+          "unit": "percent"
+        },
+        {
+          "description": "Magenta Toner",
+          "class": "toner",
+          "color": "Magenta",
+          "percent": 25,
+          "status": "ok",
+          "level_raw": 750,
+          "max_capacity": 3000,
+          "unit": "tenthsOfGrams"
+        },
+        {
+          "description": "Yellow Toner",
+          "class": "toner",
+          "color": "Yellow",
+          "percent": 10,
+          "status": "low",
+          "level_raw": 1200,
+          "max_capacity": 12000,
+          "unit": "impressions"
+        },
+        {
+          "description": "Drum Unit",
+          "class": "drum",
+          "color": "",
+          "percent": 75,
+          "status": "ok",
+          "level_raw": 45000,
+          "max_capacity": 60000,
+          "unit": "impressions"
+        },
+        {
+          "description": "Waste Toner Box",
+          "class": "waste",
+          "color": "",
+          "percent": null,
+          "status": "some",
+          "level_raw": null,
+          "max_capacity": null,
+          "unit": "percent"
+        },
+        {
+          "description": "Fuser Unit",
+          "class": "fuser",
+          "color": "",
+          "percent": null,
+          "status": "unknown",
+          "level_raw": null,
+          "max_capacity": 100,
+          "unit": "percent"
+        }
+      ],
+      "source": "standard"
+    },
+    "monochrome": {
+      "supplies": [],
+      "source": "standard",
+      "error": "standard toner snapshot contradicts certified device color capability: toner rows \"Black Toner\"=\"Black\", \"Cyan Toner\"=\"Cyan\", \"Magenta Toner\"=\"Magenta\", \"Yellow Toner\"=\"Yellow\""
+    },
+    "unknown": {
+      "supplies": [
+        {
+          "description": "Black Toner",
+          "class": "toner",
+          "color": "Black",
+          "percent": 94,
+          "status": "ok",
+          "level_raw": 94,
+          "max_capacity": 100,
+          "unit": "percent"
+        },
+        {
+          "description": "Cyan Toner",
+          "class": "toner",
+          "color": "Cyan",
+          "percent": 59,
+          "status": "ok",
+          "level_raw": 59,
+          "max_capacity": 100,
+          "unit": "percent"
+        },
+        {
+          "description": "Magenta Toner",
+          "class": "toner",
+          "color": "Magenta",
+          "percent": 25,
+          "status": "ok",
+          "level_raw": 750,
+          "max_capacity": 3000,
+          "unit": "tenthsOfGrams"
+        },
+        {
+          "description": "Yellow Toner",
+          "class": "toner",
+          "color": "Yellow",
+          "percent": 10,
+          "status": "low",
+          "level_raw": 1200,
+          "max_capacity": 12000,
+          "unit": "impressions"
+        },
+        {
+          "description": "Drum Unit",
+          "class": "drum",
+          "color": "",
+          "percent": 75,
+          "status": "ok",
+          "level_raw": 45000,
+          "max_capacity": 60000,
+          "unit": "impressions"
+        },
+        {
+          "description": "Waste Toner Box",
+          "class": "waste",
+          "color": "",
+          "percent": null,
+          "status": "some",
+          "level_raw": null,
+          "max_capacity": null,
+          "unit": "percent"
+        },
+        {
+          "description": "Fuser Unit",
+          "class": "fuser",
+          "color": "",
+          "percent": null,
+          "status": "unknown",
+          "level_raw": null,
+          "max_capacity": 100,
+          "unit": "percent"
+        }
+      ],
+      "source": "standard"
+    }
+  },
+  "status": {
+    "printer_status": "idle",
+    "error_bits": null,
+    "page_total": 312800,
+    "detected_error_state_available": true,
+    "console_text": "Ready / Energy Saver mode",
+    "alerts": [
+      {
+        "index": "1.1",
+        "severity": 4,
+        "training": 4,
+        "group": 11,
+        "code": 1101,
+        "description": "Toner low. Replace soon"
+      }
+    ],
+    "alerts_complete": true,
+    "alerts_available": true,
+    "console_available": true,
+    "vendor_errors_available": false,
+    "vendor_faults": []
+  },
+  "alerts": [
+    {
+      "index": "1.1",
+      "severity": 4,
+      "training": 4,
+      "group": 11,
+      "code": 1101,
+      "description": "Toner low. Replace soon"
+    }
+  ],
+  "alerts_complete": true,
+  "console_text": "Ready / Energy Saver mode",
+  "proven_monochrome_engine": false
+}

@@ -1,0 +1,10 @@
+{
+  "hu": {
+    "name": "Magyar",
+    "region": "hu-HU"
+  },
+  "en": {
+    "name": "English",
+    "region": "en-GB"
+  }
+}

@@ -1,0 +1,10 @@
+[Unit]
+Description=Watch for a PrinterMS signed agent update request
+Documentation=https://printerms.com/docs/agent
+
+[Path]
+PathExists=/run/printerms-agent/update.request
+Unit=printerms-agent-update.service
+
+[Install]
+WantedBy=multi-user.target

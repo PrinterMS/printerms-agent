@@ -1,0 +1,689 @@
+{
+  "boundary_version": 1,
+  "labels": [
+    {
+      "evidence_label": {
+        "s": "Toner Black"
+      },
+      "field": "supply_name",
+      "original": "Toner Black",
+      "sent": "Toner Black"
+    },
+    {
+      "evidence_label": {
+        "h": "ye5ml2qwrlwaysjdbb6nkr6x33",
+        "n": 25,
+        "shape": "Aa . Aa Aa a"
+      },
+      "field": "status_detail",
+      "original": "Ready / Energy Saver mode",
+      "sent": "Ready / Energy Saver mode"
+    },
+    {
+      "evidence_label": {
+        "h": "kmaovacamz2cyfc23mvexnskn7",
+        "n": 23,
+        "shape": "Aa a. Aa a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Toner low. Replace soon",
+      "sent": "Toner low. Replace soon"
+    },
+    {
+      "evidence_label": {
+        "s": "Toner"
+      },
+      "field": "evidence_label",
+      "original": "Toner",
+      "sent": "Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Toner Black"
+      },
+      "field": "evidence_label",
+      "original": "Toner Black",
+      "sent": "Toner Black"
+    }
+  ],
+  "notice": "Local dry run: nothing was sent to PrinterMS. Each request below is the exact body the agent would send.",
+  "printers": 1,
+  "requests": [
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "heartbeat",
+        "captured_at": "0001-01-01T00:00:00Z",
+        "health": {
+          "boundary_version": 1,
+          "collection_channels": [
+            "snmp",
+            "web"
+          ],
+          "collection_flags": {
+            "enterprise_subtree": true,
+            "labels": true,
+            "report_printer_address": true,
+            "survey": true
+          },
+          "command_delivery_protocol": 1,
+          "counter_interval_min_minutes": 60,
+          "device_count": 1,
+          "device_walk_protocol": 1,
+          "discovery_state": "pending",
+          "evidence_outbox_full": false,
+          "evidence_plan_rejected": 0,
+          "evidence_protocol": 1,
+          "ledger_state": "on",
+          "out_of_scope_devices": 0,
+          "outbox_capacity_reached": false,
+          "outbox_dead_letter_batches": 0,
+          "outbox_pending_batches": 6,
+          "outbox_stored_bytes": "varies",
+          "rejected_cidrs_unparsed": 0,
+          "scan_range_policy": "open",
+          "security_protocol": 1,
+          "self_update_supported": false,
+          "snmp_min_version": "v1",
+          "snmp_weak_v3_crypto": false,
+          "token_storage": "file",
+          "unidentified_printer_protocol": 1,
+          "update_mode": "approval",
+          "work_assignment_protocol": 1
+        },
+        "kind": "heartbeat",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-1",
+        "captured_at": "varies",
+        "counters": [
+          {
+            "captured_at": "varies",
+            "counter_rule": "builtin:builtin:auto:mono=false:sel=3",
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "has_split": true,
+            "mono": 245310,
+            "total": 245310,
+            "total_unit": "impressions",
+            "uptime_sec": 86523
+          }
+        ],
+        "kind": "counters",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-2",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "metric": "counter",
+            "reason": "available",
+            "source": "standard_and_vendor",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-3",
+        "captured_at": "varies",
+        "kind": "supplies",
+        "platform": "varies",
+        "supplies": [
+          {
+            "captured_at": "varies",
+            "color": "Black",
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "level_pct": 35,
+            "level_raw": 35,
+            "status": "ok",
+            "supply_class": "toner",
+            "supply_name": "Toner Black",
+            "unit": "percent"
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-4",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "metric": "toner",
+            "reason": "available",
+            "source": "vendor_mib",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-5",
+        "captured_at": "varies",
+        "kind": "status",
+        "platform": "varies",
+        "statuses": [
+          {
+            "alert_sources_collected": [
+              "printer_mib"
+            ],
+            "alerts": [
+              {
+                "code": 1101,
+                "description": "Toner low. Replace soon",
+                "group": 11,
+                "index": "1.1",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              }
+            ],
+            "alerts_collected": true,
+            "captured_at": "varies",
+            "detail": "Ready / Energy Saver mode",
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "page_count_total": 245310
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-6",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "metric": "errors",
+            "reason": "available",
+            "source": "combined",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-7",
+        "captured_at": "varies",
+        "evidence": [
+          {
+            "boundary": 1,
+            "channels": [
+              "snmp"
+            ],
+            "device": {
+              "firmware": "1.02",
+              "ip": "192.0.2.10",
+              "manufacturer": "Ricoh",
+              "model": "IM 2702",
+              "serial": "SANITIZED-RICOH-COLOR-0001"
+            },
+            "manifest": "sha256:2f28aa1eacfd4dc670928f00243619883ca05e7df7abdb38ca7537a3915f207b",
+            "mode": "survey",
+            "parser": 1,
+            "snapshot": {
+              "captured_at": "varies",
+              "coverage": [
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.1",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.25.3",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.43",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.2699.1.2",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.367.3.2.1.1",
+                  "s": "complete",
+                  "src": "pen_sys"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.367.3.2.1.2",
+                  "s": "complete",
+                  "src": "pen_sys"
+                }
+              ],
+              "identity": {
+                "aliases": [],
+                "pen_hr": [
+                  367
+                ],
+                "pen_sys": 367,
+                "sys_object_id": "1.3.6.1.4.1.367.1.1"
+              },
+              "snmp": [
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.1.0",
+                  "s": "RICOH IM 2702 1.02 / RICOH Network Printer C model",
+                  "t": "id"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.1.2.0",
+                  "s": "1.3.6.1.4.1.367.1.1",
+                  "t": "oid"
+                },
+                {
+                  "a": "i",
+                  "i": 8652345,
+                  "o": "1.3.6.1.2.1.1.3.0",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.4.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.5.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.6.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.25.3.2.1.2.1",
+                  "s": "1.3.6.1.2.1.25.3.1.5",
+                  "t": "oid"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.25.3.2.1.3.1",
+                  "s": "IM 2702",
+                  "t": "id"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.25.3.2.1.4.1",
+                  "s": "1.3.6.1.4.1.367.1.1",
+                  "t": "oid"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.2.1.25.3.2.1.5.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.25.3.5.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.25.3.5.1.2.1",
+                  "s": "00",
+                  "t": "hex"
+                },
+                {
+                  "a": "i",
+                  "i": 13,
+                  "o": "1.3.6.1.2.1.43.5.1.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.5.1.1.17.1",
+                  "s": "SANITIZED-RICOH-COLOR-0001",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.10.2.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 245310,
+                  "o": "1.3.6.1.2.1.43.10.2.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1,
+                  "o": "1.3.6.1.2.1.43.10.2.1.6.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.10.2.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.1",
+                  "t": "lbl"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 35,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.2",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 11,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1101,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.367.3.2.1.1.1.1.0",
+                  "s": "IM 2702",
+                  "t": "id"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.367.3.2.1.1.1.2.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.1.4.0",
+                  "s": "SANITIZED-RICOH-COLOR-0001",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 245310,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.1.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 180200,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.2.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1210,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.3.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 63900,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.4.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 401,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.2.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 874,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.2.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 874,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.2.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 201,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.2.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 61000,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.9.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 2000,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.9.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 2500,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.9.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 9000,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.9.4",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Toner Black"
+                  },
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.2.1",
+                  "t": "lbl"
+                },
+                {
+                  "a": "i",
+                  "i": 35,
+                  "o": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.5.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.2699.1.2.1.2.1.1.3.1",
+                  "s": "MFG:Ricoh;MDL:IM C3000;CMD:PCL,PJL,POSTSCRIPT;CLS:PRINTER;",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.4.1.2699.1.2.1.2.1.1.4.1",
+                  "t": "int"
+                }
+              ],
+              "stable": true
+            }
+          }
+        ],
+        "kind": "evidence",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "CodeBanner": "\n%s\n  PrinterMS Agent - aktiválásra vár\n\n  AKTIVÁLÁSI KÓD: %s\n\n  1. Nyissa meg a PrinterMS-t: Hálózatok > Új ügynök\n  2. Írja be a fenti kódot, és hagyja jóvá az ügynököt.\n\n  Érvényes eddig: %s. Ha lejár, az ügynök magától új kódot kér.\n  %s\n%s\n\n",
+  "ApprovedBanner": "\n%s\n  Az ügynök csatlakozott a PrinterMS-hez.\n\n  Szervezet:    %s\n  Hálózat:      %s\n  Ügynök neve:  %s\n%s\n\n",
+  "DeniedBanner": "\n%s\n  Egy PrinterMS-felhasználó elutasította ennek a gépnek az\n  aktiválását. Ha ez tévedés volt, kérjen új kódot:\n\n      %s\n%s\n\n",
+  "DormantBanner": "\n%s\n  Az ügynököt senki nem hagyta jóvá, ezért az aktiválás szünetel.\n  Új kód kéréséhez futtassa:\n\n      %s\n%s\n\n",
+  "CodeAgain": "A kód később is lekérdezhető:",
+  "SetupFooter": "A telepítés a jóváhagyás után fejeződik be. Ha ez az ablak bezárul,\n  futtassa újra ugyanazt a telepítést: ugyanazt a kódot kapja.",
+  "NativeCommand": "sudo printerms-agent --activation-code",
+  "ContainerCommand": "docker exec <konténer neve> printerms-agent --activation-code",
+  "WindowsCommand": "\"%ProgramFiles%\\PrinterMS\\Agent\\printerms-agent.exe\" --activation-code (rendszergazdaként)"
+}

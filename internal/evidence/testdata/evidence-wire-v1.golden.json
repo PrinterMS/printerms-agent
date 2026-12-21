@@ -1,0 +1,146 @@
+{
+  "contract": "printerms evidence wire v1",
+  "label_key_hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "heartbeat_health": {
+    "evidence_protocol": 1,
+    "security_protocol": 2,
+    "boundary_version": 1,
+    "collection_channels": ["snmp", "ipp", "web"],
+    "collection_flags": {
+      "enterprise_subtree": true,
+      "labels": true,
+      "survey": true,
+      "report_printer_address": true
+    },
+    "ledger_state": "on",
+    "evidence_plan_id": "sha256:a52ac5ca71eaa180f17204022c2da59db860fe82ab7bd29150c8ff4f3b1de291",
+    "evidence_plan_rejected": 0,
+    "evidence_outbox_full": false
+  },
+  "heartbeat_response": {
+    "evidence": true,
+    "evidence_plan_digest": "sha256:a52ac5ca71eaa180f17204022c2da59db860fe82ab7bd29150c8ff4f3b1de291",
+    "collection": {
+      "counters_enabled": true,
+      "legacy_counters": true
+    }
+  },
+  "evidence_plan": {
+    "plan": 1,
+    "id": "sha256:a52ac5ca71eaa180f17204022c2da59db860fe82ab7bd29150c8ff4f3b1de291",
+    "expires_at": "2027-03-01T00:00:00Z",
+    "default": {
+      "cadence_hours": 24,
+      "survey": "allow",
+      "channels": ["snmp", "ipp", "web"]
+    },
+    "families": [
+      {
+        "match": {
+          "sys_object_id": "1.3.6.1.4.1.367.1.1",
+          "model": "MP 501",
+          "firmware_token": "1.28"
+        },
+        "snmp": {
+          "walk": ["1.3.6.1.2.1.43.10.2.1", "1.3.6.1.4.1.367.3.2.1.2.19.5.1"],
+          "skip": ["1.3.6.1.4.1.367.3.2.1.2.24.1.1"]
+        },
+        "ipp": {
+          "attributes": ["printer-impressions-completed", "printer-serial-number"]
+        },
+        "web": {
+          "entries": ["ricoh.counter"]
+        },
+        "survey": "allow",
+        "cadence_hours": 24
+      }
+    ],
+    "devices": [
+      {
+        "serial": "Z999ZZ00001",
+        "resurvey": false,
+        "cadence_hours": 24
+      }
+    ]
+  },
+  "telemetry_batch": {
+    "agent_version": "2.2.0",
+    "platform": "windows",
+    "architecture": "amd64",
+    "batch_id": "00000000-0000-4000-8000-000000000001",
+    "kind": "evidence",
+    "captured_at": "2027-02-01T09:00:05Z",
+    "evidence": [
+      {
+        "device": {
+          "serial": "Z999ZZ00001",
+          "manufacturer": "RICOH",
+          "model": "MP 501",
+          "firmware": "1.28",
+          "ip": "192.0.2.50",
+          "mac": "00:00:5e:00:53:01"
+        },
+        "boundary": 1,
+        "manifest": "sha256:64df44a8804deae8547b4d1127420aed13a818d0fc67688e1f3de6006b13e0f5",
+        "plan_id": "sha256:a52ac5ca71eaa180f17204022c2da59db860fe82ab7bd29150c8ff4f3b1de291",
+        "mode": "read",
+        "channels": ["snmp", "ipp", "web"],
+        "parser": 1,
+        "snapshot": {
+          "captured_at": "2027-02-01T09:00:00Z",
+          "stable": true,
+          "identity": {
+            "sys_object_id": "1.3.6.1.4.1.367.1.1",
+            "pen_sys": 367,
+            "pen_hr": [367],
+            "aliases": []
+          },
+          "snmp": [
+            {"o": "1.3.6.1.2.1.1.1.0", "t": "id", "a": "s", "s": "RICOH MP 501 1.28 / RICOH Network Printer C model"},
+            {"o": "1.3.6.1.2.1.1.2.0", "t": "oid", "a": "oid", "s": "1.3.6.1.4.1.367.1.1"},
+            {"o": "1.3.6.1.2.1.1.3.0", "t": "int", "a": "tt", "i": 8640000},
+            {"o": "1.3.6.1.2.1.1.5.0", "t": "redacted", "a": "s", "why": "class"},
+            {"o": "1.3.6.1.2.1.2.2.1.6.1", "t": "id", "a": "s", "s": "00005e005301"},
+            {"o": "1.3.6.1.2.1.25.3.5.1.2.1", "t": "hex", "a": "s", "s": "00"},
+            {"o": "1.3.6.1.2.1.43.5.1.1.17.1", "t": "id", "a": "s", "s": "Z999ZZ00001"},
+            {"o": "1.3.6.1.2.1.43.10.2.1.4.1.1", "t": "int", "a": "c32", "i": 123456},
+            {"o": "1.3.6.1.2.1.43.11.1.1.6.1.1", "t": "lbl", "a": "s", "l": {"s": "Black Toner"}},
+            {"o": "1.3.6.1.2.1.43.11.1.1.9.1.1", "t": "int", "a": "i", "i": 40},
+            {"o": "1.3.6.1.2.1.43.16.5.1.2.1.1", "t": "code", "a": "s", "c": ["SC542"]},
+            {"o": "1.3.6.1.2.1.43.18.1.1.8.1.1", "t": "code", "a": "s", "c": ["SC542"]},
+            {"o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.6.1", "t": "lbl", "a": "s", "l": {"s": "Total"}},
+            {"o": "1.3.6.1.4.1.367.3.2.1.2.19.5.1.9.1", "t": "int", "a": "i", "i": 123456},
+            {"o": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.3.1", "t": "lbl", "a": "s", "l": {"h": "2aw56g7kg44m5javqaxl5nhy2f", "n": 14, "shape": "Aa Aa"}},
+            {"o": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.3.2", "t": "lbl", "a": "s", "l": {"h": "c6njgotu6xwubsjv7hewzdymb2", "n": 18, "shape": "Aa a"}},
+            {"o": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.5.1", "t": "int", "a": "i", "i": 2345},
+            {"o": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.5.2", "t": "int", "a": "i", "i": 6789},
+            {"o": "1.3.6.1.4.1.367.3.2.1.6.1.1.4.0", "t": "redacted", "a": "ip", "why": "class"},
+            {"o": "1.3.6.1.4.1.367.3.2.1.6.1.1.9.0", "t": "redacted", "a": "c64", "why": "overflow"}
+          ],
+          "coverage": [
+            {"root": "1.3.6.1.2.1.1", "m": "walk", "s": "complete", "src": "standard"},
+            {"root": "1.3.6.1.2.1.43", "m": "walk", "s": "complete", "src": "standard"},
+            {"root": "1.3.6.1.4.1.367.3.2.1.2.19.5.1", "m": "walk", "s": "complete", "src": "pen_sys"},
+            {"root": "1.3.6.1.4.1.367.3.2.1.2.24.1.1", "m": "walk", "s": "truncated", "last": "1.3.6.1.4.1.367.3.2.1.2.24.1.1.5.2", "src": "pen_sys", "budget": true}
+          ],
+          "ipp": [
+            {"n": "printer-impressions-completed", "i": 123456},
+            {"n": "printer-serial-number", "s": "Z999ZZ00001"},
+            {"n": "printer-state-reasons", "s": "toner-low-warning"},
+            {"n": "marker-names[0]", "s": "Black Toner"}
+          ],
+          "ipp_state": "complete",
+          "http": [
+            {"p": "ricoh.counter", "l": [{"s": "Zählerstand gesamt"}], "i": 123456},
+            {"p": "ricoh.counter", "l": [{"s": "Kopierer"}, {"s": "Schwarz/Weiß"}], "i": 23456},
+            {"p": "ricoh.counter", "l": [{"h": "2aw56g7kg44m5javqaxl5nhy2f", "n": 14, "shape": "Aa Aa"}], "i": 2345}
+          ],
+          "http_pages": [
+            {"p": "ricoh.counter", "s": "complete"},
+            {"p": "ricoh.status", "s": "auth_required"}
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,253 @@
+{
+  "description": "Install failure codes (PMS-X000) that installers show and send to an install link's organization. Single source of truth: the PrinterMS app's texts and its failure code reference are generated from this file. Families: I = Windows Setup, S = install.sh (Linux, macOS), B = the short-command bootstrap (agent.printerms.com/install.sh). U is the Windows uninstaller and is never reported. meaning and whatToDo are read by the service company in the app: Hungarian uses the informal voice.",
+  "codes": [
+    {
+      "code": "PMS-I001", "platform": "windows", "step": "Installation folders", "reported": true,
+      "meaning": { "hu": "A Windows telepítési mappái nem érhetők el ezen a gépen.", "en": "The Windows installation folders are not available on this computer." },
+      "whatToDo": { "hu": "Kérd meg az ügyfelet, hogy indítsa újra a gépet, és futtassa újra a telepítőt. Ha nem segít, telepítsetek egy másik gépre.", "en": "Ask the client to restart the computer and run Setup again. If that does not help, install on another computer." }
+    },
+    {
+      "code": "PMS-I002", "platform": "windows", "step": "Installation log", "reported": true,
+      "meaning": { "hu": "A telepítési naplót nem sikerült létrehozni.", "en": "The installation log could not be created." },
+      "whatToDo": { "hu": "Ellenőriztesd, van-e szabad hely a C: meghajtón, és nem blokkolja-e víruskereső a PrinterMS mappáit, majd futtassák újra a telepítőt.", "en": "Have the client check free space on drive C: and that no antivirus blocks the PrinterMS folders, then run Setup again." }
+    },
+    {
+      "code": "PMS-I003", "platform": "windows", "step": "Administrator approval and Windows version", "reported": false,
+      "note": "Fails before the reporter starts: shown in Setup only, never sent.",
+      "meaning": { "hu": "A telepítő nem kapott rendszergazdai jóváhagyást, vagy a Windows régebbi a 10-es verziónál.", "en": "Setup did not get administrator approval, or Windows is older than version 10." },
+      "whatToDo": { "hu": "A telepítőt rendszergazdai jóváhagyással, Windows 10 vagy újabb gépen kell futtatni.", "en": "Setup must run with administrator approval on Windows 10 or later." }
+    },
+    {
+      "code": "PMS-I004", "platform": "windows", "step": "Release check and version guard", "reported": true,
+      "note": "Two causes: invalid release trust information (fails before the reporter starts, not sent) and an attempt to replace a newer installed agent with an older one (sent).",
+      "meaning": { "hu": "A telepítő régebbi, mint a gépen már futó ügynök, vagy sérült a kiadási információja.", "en": "Setup is older than the agent already on this computer, or its release information is damaged." },
+      "whatToDo": { "hu": "Töltsék le újra a telepítőt a telepítő linkről, és azzal próbálják újra.", "en": "Download Setup again from the install link and try again with it." }
+    },
+    {
+      "code": "PMS-I006", "platform": "windows", "step": "Embedded agent check", "reported": true,
+      "meaning": { "hu": "A telepítőben lévő ügynök sérült, vagy nem ehhez a kiadáshoz tartozik.", "en": "The agent inside Setup is damaged or does not belong to this release." },
+      "whatToDo": { "hu": "Töltsék le újra a telepítőt a linkről. Ha újra előfordul, valami (például proxy vagy víruskereső) módosítja a letöltést.", "en": "Download Setup again from the link. If it happens again, something (for example a proxy or antivirus) changes the download." }
+    },
+    {
+      "code": "PMS-I007", "platform": "windows", "step": "Installer lock", "reported": true,
+      "meaning": { "hu": "Egy másik PrinterMS telepítés vagy eltávolítás már fut ezen a gépen.", "en": "Another PrinterMS installation or removal is already running on this computer." },
+      "whatToDo": { "hu": "Várják meg, amíg befejeződik, vagy indítsák újra a gépet, majd futtassák újra a telepítőt.", "en": "Wait until it finishes, or restart the computer, then run Setup again." }
+    },
+    {
+      "code": "PMS-I008", "platform": "windows", "step": "Protected workspace", "reported": true,
+      "meaning": { "hu": "A telepítő védett munkaterületét nem sikerült létrehozni.", "en": "The protected installation workspace could not be created." },
+      "whatToDo": { "hu": "Ellenőriztesd a szabad helyet és a víruskeresőt, indítsák újra a gépet, majd futtassák újra a telepítőt.", "en": "Have the client check free space and antivirus, restart the computer, then run Setup again." }
+    },
+    {
+      "code": "PMS-I010", "platform": "windows", "step": "Interrupted installation recovery", "reported": true,
+      "meaning": { "hu": "Egy korábban megszakadt telepítést nem lehet biztonságosan folytatni.", "en": "An earlier interrupted installation cannot be continued safely." },
+      "whatToDo": { "hu": "Indítsák újra a gépet, és futtassák újra a telepítőt. Ha megmarad, írj a PrinterMS ügyfélszolgálatnak, és küldd el a telepítési naplót.", "en": "Restart the computer and run Setup again. If it persists, contact PrinterMS support with the installation log." }
+    },
+    {
+      "code": "PMS-I012", "platform": "windows", "step": "Setup signature check", "reported": true,
+      "meaning": { "hu": "A Windows nem tudta ellenőrizni a PrinterMS telepítő digitális aláírását.", "en": "Windows could not verify the digital signature of PrinterMS Setup." },
+      "whatToDo": { "hu": "Töltsék le újra a telepítőt a linkről. Ha megmarad, egy biztonsági szoftver vagy a gép tanúsítványbeállítása akadályozza az ellenőrzést.", "en": "Download Setup again from the link. If it persists, security software or the computer's certificate settings block the check." }
+    },
+    {
+      "code": "PMS-I013", "platform": "windows", "step": "Agent signature check", "reported": true,
+      "meaning": { "hu": "A Windows nem tudta ellenőrizni a telepítőben lévő ügynököt.", "en": "Windows could not verify the agent inside Setup." },
+      "whatToDo": { "hu": "Töltsék le újra a telepítőt a linkről. Ha megmarad, nézzétek meg, nem tiltja-e víruskereső a PrinterMS programot.", "en": "Download Setup again from the link. If it persists, check whether antivirus blocks the PrinterMS program." }
+    },
+    {
+      "code": "PMS-I014", "platform": "windows", "step": "Earlier approved identity", "reported": true,
+      "meaning": { "hu": "A gép korábban jóváhagyott azonosítóját nem sikerült biztonságosan beolvasni.", "en": "The computer's earlier approved identity could not be read safely." },
+      "whatToDo": { "hu": "Futtassák újra a telepítőt. Ha megmarad, írj a PrinterMS ügyfélszolgálatnak.", "en": "Run Setup again. If it persists, contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-I015", "platform": "windows", "step": "Activation approval", "reported": true,
+      "meaning": { "hu": "Egy PrinterMS felhasználó elutasította a gép aktiválását, vagy hét napig senki nem hagyta jóvá.", "en": "A PrinterMS user declined this computer's activation, or nobody approved it within seven days." },
+      "whatToDo": { "hu": "Ha tévedés volt, kérd meg az ügyfelet, hogy futtassa újra a telepítőt, és hagyd jóvá az új kódot.", "en": "If it was a mistake, ask the client to run Setup again and approve the new code." }
+    },
+    {
+      "code": "PMS-I016", "platform": "windows", "step": "Activation wait", "reported": true,
+      "meaning": { "hu": "Az ügyfél megszakította a telepítést.", "en": "The client cancelled the installation." },
+      "whatToDo": { "hu": "Kérd meg, hogy futtassa újra a telepítőt: ugyanott folytatja.", "en": "Ask them to run Setup again: it continues where it stopped." }
+    },
+    {
+      "code": "PMS-I017", "platform": "windows", "step": "Activation", "reported": true,
+      "meaning": { "hu": "Az ügynök aktiválása nem fejeződött be, a gép valószínűleg nem éri el a PrinterMS-t.", "en": "Agent activation did not complete. The computer probably cannot reach PrinterMS." },
+      "whatToDo": { "hu": "Ellenőriztesd az internetkapcsolatot, a tűzfalat és a proxyt (kimenő HTTPS az api.printerms.com felé), majd futtassák újra a telepítőt.", "en": "Have the client check the internet connection, firewall and proxy (outbound HTTPS to api.printerms.com), then run Setup again." }
+    },
+    {
+      "code": "PMS-I018", "platform": "windows", "step": "Saving the approved identity", "reported": true,
+      "meaning": { "hu": "A jóváhagyott gépazonosítót nem sikerült biztonságosan elmenteni.", "en": "The approved identity could not be saved safely." },
+      "whatToDo": { "hu": "Ellenőriztesd a szabad helyet és a víruskeresőt, majd futtassák újra a telepítőt.", "en": "Have the client check free space and antivirus, then run Setup again." }
+    },
+    {
+      "code": "PMS-I019", "platform": "windows", "step": "Recovery tools and replacement", "reported": true,
+      "meaning": { "hu": "A helyreállító és eltávolító eszközöket vagy a meglévő telepítés cseréjét nem sikerült előkészíteni.", "en": "The recovery and removal tools, or the replacement of the existing installation, could not be prepared." },
+      "whatToDo": { "hu": "Indítsák újra a gépet, és futtassák újra a telepítőt. Ha megmarad, nézzétek meg, nem blokkolja-e víruskereső a PrinterMS mappáit.", "en": "Restart the computer and run Setup again. If it persists, check whether antivirus blocks the PrinterMS folders." }
+    },
+    {
+      "code": "PMS-I020", "platform": "windows", "step": "Program files", "reported": true,
+      "meaning": { "hu": "Az ügynök programfájljait nem sikerült telepíteni.", "en": "The agent's program files could not be installed." },
+      "whatToDo": { "hu": "Általában víruskereső vagy kevés szabad hely okozza. Ellenőriztesd, majd futtassák újra a telepítőt.", "en": "This is usually antivirus or low disk space. Have the client check both, then run Setup again." }
+    },
+    {
+      "code": "PMS-I021", "platform": "windows", "step": "Windows service", "reported": true,
+      "meaning": { "hu": "A PrinterMS Windows-szolgáltatást nem sikerült beállítani.", "en": "The PrinterMS Windows service could not be configured." },
+      "whatToDo": { "hu": "Indítsák újra a gépet, és futtassák újra a telepítőt. Ha megmarad, házirend vagy biztonsági szoftver tilthatja a szolgáltatás létrehozását: kérdezd meg az ügyfél rendszergazdáját.", "en": "Restart the computer and run Setup again. If it persists, a policy or security software may block creating services: ask the client's IT administrator." }
+    },
+    {
+      "code": "PMS-I022", "platform": "windows", "step": "Folder access rules", "reported": true,
+      "meaning": { "hu": "A PrinterMS mappák hozzáférési szabályait nem sikerült beállítani.", "en": "The access rules of the PrinterMS folders could not be set." },
+      "whatToDo": { "hu": "Házirend vagy biztonsági szoftver tilthatja. Nézzétek meg az ügyfél rendszergazdájával, majd futtassák újra a telepítőt.", "en": "A policy or security software may block it. Check with the client's IT administrator, then run Setup again." }
+    },
+    {
+      "code": "PMS-I023", "platform": "windows", "step": "Apps list registration", "reported": true,
+      "meaning": { "hu": "A telepítőt nem sikerült felvenni a Windows alkalmazáslistájába.", "en": "Setup could not be registered in the Windows apps list." },
+      "whatToDo": { "hu": "Indítsák újra a gépet, és futtassák újra a telepítőt.", "en": "Restart the computer and run Setup again." }
+    },
+    {
+      "code": "PMS-I024", "platform": "windows", "step": "Previous status marker", "reported": true,
+      "meaning": { "hu": "Az ügynök korábbi állapotjelzőjét nem sikerült törölni.", "en": "The agent's previous status marker could not be removed." },
+      "whatToDo": { "hu": "Indítsák újra a gépet, és futtassák újra a telepítőt.", "en": "Restart the computer and run Setup again." }
+    },
+    {
+      "code": "PMS-I025", "platform": "windows", "step": "Service start", "reported": true,
+      "meaning": { "hu": "A PrinterMS ügynök szolgáltatás nem indult el.", "en": "The PrinterMS agent service did not start." },
+      "whatToDo": { "hu": "Indítsák újra a gépet, és futtassák újra a telepítőt. Ha megmarad, kérd el a telepítési naplót, és írj a PrinterMS ügyfélszolgálatnak.", "en": "Restart the computer and run Setup again. If it persists, get the installation log and contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-I026", "platform": "windows", "step": "First connection", "reported": true,
+      "meaning": { "hu": "Az ügynök elindult, de nem tudta megerősíteni a kapcsolatot a PrinterMS-szel.", "en": "The agent started but could not confirm its connection to PrinterMS." },
+      "whatToDo": { "hu": "Ellenőriztesd, hogy a gép eléri-e az api.printerms.com címet HTTPS-en (tűzfal, proxy), majd futtassák újra a telepítőt.", "en": "Have the client check that the computer reaches api.printerms.com over HTTPS (firewall, proxy), then run Setup again." }
+    },
+    {
+      "code": "PMS-I027", "platform": "windows", "step": "Finishing the installation", "reported": true,
+      "meaning": { "hu": "A sikeres telepítést nem sikerült biztonságosan lezárni.", "en": "The successful installation could not be finalized safely." },
+      "whatToDo": { "hu": "Futtassák újra a telepítőt, ez rendben befejezi. Ha megmarad, írj a PrinterMS ügyfélszolgálatnak.", "en": "Run Setup again to finish it properly. If it persists, contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-I099", "platform": "windows", "step": "Rollback", "reported": false,
+      "note": "Joined to the original failure: Setup shows it, but the reporter sends the original step's code.",
+      "meaning": { "hu": "A telepítés nem sikerült, és a korábbi állapotot csak részben lehetett visszaállítani.", "en": "Installation failed and the previous state could only be partly restored." },
+      "whatToDo": { "hu": "Kérd el a telepítési naplót (C:\\ProgramData\\PrinterMS\\Installer\\Logs), és írj a PrinterMS ügyfélszolgálatnak.", "en": "Get the installation log (C:\\ProgramData\\PrinterMS\\Installer\\Logs) and contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-S001", "platform": "unix", "step": "Administrator rights", "reported": true,
+      "meaning": { "hu": "A telepítő nem rendszergazdaként (root) futott.", "en": "The installer did not run as administrator (root)." },
+      "whatToDo": { "hu": "Kérd meg az ügyfelet, hogy a telepítő oldalon látható parancsot másolja be változtatás nélkül, a sudo résszel együtt.", "en": "Ask the client to paste the command from the install page unchanged, including sudo." }
+    },
+    {
+      "code": "PMS-S002", "platform": "unix", "step": "Required tools", "reported": true,
+      "meaning": { "hu": "Hiányzik egy szükséges rendszereszköz (curl, tar vagy sha256sum/shasum).", "en": "A required system tool is missing (curl, tar or sha256sum/shasum)." },
+      "whatToDo": { "hu": "Telepíttesd a hiányzó eszközt (például apt-get install curl), majd futtassák újra a parancsot.", "en": "Have the missing tool installed (for example apt-get install curl), then run the command again." }
+    },
+    {
+      "code": "PMS-S003", "platform": "unix", "step": "Processor architecture", "reported": true,
+      "meaning": { "hu": "A gép processzora nem támogatott (például 32 bites ARM).", "en": "The computer's processor is not supported (for example 32-bit ARM)." },
+      "whatToDo": { "hu": "Telepítsetek 64 bites gépre (x86-64 vagy arm64), például egy másik gépre ugyanazon a hálózaton.", "en": "Install on a 64-bit computer (x86-64 or arm64), for example another computer on the same network." }
+    },
+    {
+      "code": "PMS-S004", "platform": "unix", "step": "Linux service manager", "reported": true,
+      "meaning": { "hu": "A Linux rendszeren nincs systemd, ezért a szolgáltatás nem telepíthető.", "en": "This Linux system has no systemd, so the service cannot be installed." },
+      "whatToDo": { "hu": "Használjátok a Docker változatot, vagy telepítsetek egy másik gépre.", "en": "Use the Docker version, or install on another computer." }
+    },
+    {
+      "code": "PMS-S005", "platform": "unix", "step": "Operating system", "reported": true,
+      "meaning": { "hu": "Az operációs rendszer nem Linux és nem macOS.", "en": "The operating system is neither Linux nor macOS." },
+      "whatToDo": { "hu": "Telepítsetek Windows, Linux vagy macOS gépre, vagy használjátok a Docker változatot.", "en": "Install on a Windows, Linux or macOS computer, or use the Docker version." }
+    },
+    {
+      "code": "PMS-S006", "platform": "unix", "step": "macOS version", "reported": true,
+      "meaning": { "hu": "A macOS túl régi, legalább macOS 13 Ventura kell.", "en": "macOS is too old: at least macOS 13 Ventura is required." },
+      "whatToDo": { "hu": "Frissíttesd a gépet, vagy telepítsetek egy másik gépre ugyanazon a hálózaton.", "en": "Have the Mac updated, or install on another computer on the same network." }
+    },
+    {
+      "code": "PMS-S007", "platform": "unix", "step": "Command parameters", "reported": true,
+      "meaning": { "hu": "A telepítő parancs egyik paramétere hiányos vagy sérült, valószínűleg a másoláskor.", "en": "A parameter of the install command is incomplete or damaged, probably while copying." },
+      "whatToDo": { "hu": "Kérd meg az ügyfelet, hogy másolja ki újra a teljes parancsot a telepítő oldalról.", "en": "Ask the client to copy the whole command again from the install page." }
+    },
+    {
+      "code": "PMS-S008", "platform": "unix", "step": "Requested IP ranges", "reported": true,
+      "meaning": { "hu": "A parancsban megadott IP-címek vagy tartományok érvénytelenek.", "en": "The IP addresses or ranges in the command are invalid." },
+      "whatToDo": { "hu": "Javítsd a hálózat IP-tartományait a PrinterMS-ben, és küldd el újra a linket, vagy telepítsetek tartományok nélkül.", "en": "Fix the network's IP ranges in PrinterMS and send the link again, or install without ranges." }
+    },
+    {
+      "code": "PMS-S009", "platform": "unix", "step": "Agent download", "reported": true,
+      "meaning": { "hu": "Az ügynök letöltése nem sikerült.", "en": "The agent download failed." },
+      "whatToDo": { "hu": "Ellenőriztesd, hogy a gép eléri-e a github.com címet HTTPS-en (tűzfal, proxy), majd futtassák újra a parancsot.", "en": "Have the client check that the computer reaches github.com over HTTPS (firewall, proxy), then run the command again." }
+    },
+    {
+      "code": "PMS-S010", "platform": "unix", "step": "Checksum download", "reported": true,
+      "meaning": { "hu": "Az ellenőrző lenyomatok (checksums.txt) letöltése nem sikerült.", "en": "The checksums file (checksums.txt) could not be downloaded." },
+      "whatToDo": { "hu": "Ellenőriztesd a kapcsolatot a github.com felé, majd futtassák újra a parancsot.", "en": "Have the client check the connection to github.com, then run the command again." }
+    },
+    {
+      "code": "PMS-S011", "platform": "unix", "step": "Checksum verification", "reported": true,
+      "meaning": { "hu": "A letöltött ügynök ellenőrzése nem sikerült: a lenyomat nem egyezik.", "en": "Verifying the downloaded agent failed: the checksum does not match." },
+      "whatToDo": { "hu": "Futtassák újra a parancsot. Ha megmarad, valami (például proxy) módosítja a letöltést: írj a PrinterMS ügyfélszolgálatnak.", "en": "Run the command again. If it persists, something (for example a proxy) changes the download: contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-S012", "platform": "unix", "step": "Unpacking", "reported": true,
+      "meaning": { "hu": "A letöltött csomagot nem sikerült kibontani, vagy hiányzik belőle az ügynök.", "en": "The downloaded package could not be unpacked, or the agent is missing from it." },
+      "whatToDo": { "hu": "Ellenőriztesd a szabad helyet a /tmp mappában, majd futtassák újra a parancsot.", "en": "Have the client check free space in /tmp, then run the command again." }
+    },
+    {
+      "code": "PMS-S013", "platform": "unix", "step": "Existing configuration", "reported": true,
+      "meaning": { "hu": "A gépen lévő korábbi ügynökbeállítás sérült, ezért a telepítő nem nyúlt hozzá.", "en": "The existing agent configuration on this computer is damaged, so the installer left it untouched." },
+      "whatToDo": { "hu": "Távolítsák el a régi ügynököt (a parancs végére: -s -- uninstall), majd telepítsenek újra.", "en": "Remove the old agent (append -s -- uninstall to the command), then install again." }
+    },
+    {
+      "code": "PMS-S014", "platform": "unix", "step": "Data folder", "reported": true,
+      "meaning": { "hu": "A beállított adatmappa (data_dir) nem alkalmas a szolgáltatásnak.", "en": "The configured data folder (data_dir) is not suitable for the service." },
+      "whatToDo": { "hu": "Javíttasd a data_dir értékét az agent.json fájlban, vagy távolítsák el az ügynököt, és telepítsenek újra.", "en": "Have data_dir fixed in agent.json, or remove the agent and install again." }
+    },
+    {
+      "code": "PMS-S015", "platform": "unix", "step": "Update in progress", "reported": true,
+      "meaning": { "hu": "Éppen fut az ügynök aláírt frissítése.", "en": "A signed agent update is running right now." },
+      "whatToDo": { "hu": "Várjanak néhány percet, majd futtassák újra a parancsot.", "en": "Wait a few minutes, then run the command again." }
+    },
+    {
+      "code": "PMS-S016", "platform": "unix", "step": "Service account", "reported": true,
+      "meaning": { "hu": "A printerms-agent rendszerfelhasználót nem sikerült létrehozni, vagy a meglévő nem biztonságos.", "en": "The printerms-agent system user could not be created, or the existing one is not safe." },
+      "whatToDo": { "hu": "Kérd meg az ügyfél rendszergazdáját, hogy nézze meg a printerms-agent felhasználót (bejelentkezni nem tudó rendszerfelhasználó kell), majd futtassák újra a parancsot.", "en": "Ask the client's IT administrator to check the printerms-agent user (it must be a system user that cannot log in), then run the command again." }
+    },
+    {
+      "code": "PMS-S017", "platform": "unix", "step": "Program files and configuration", "reported": true,
+      "meaning": { "hu": "Az ügynök fájljait vagy beállítását nem sikerült a gépre írni.", "en": "The agent's files or configuration could not be written to the computer." },
+      "whatToDo": { "hu": "Ellenőriztesd a szabad helyet és azt, hogy a /usr/local/bin és az /etc írható-e, majd futtassák újra a parancsot.", "en": "Have the client check free space and that /usr/local/bin and /etc are writable, then run the command again." }
+    },
+    {
+      "code": "PMS-S018", "platform": "unix", "step": "Service registration and start", "reported": true,
+      "meaning": { "hu": "Az ügynök szolgáltatását (systemd vagy launchd) nem sikerült beállítani vagy elindítani.", "en": "The agent service (systemd or launchd) could not be set up or started." },
+      "whatToDo": { "hu": "Futtassák újra a parancsot. Ha megmarad, kérd el a systemctl status printerms-agent (Linux) kimenetét, és írj a PrinterMS ügyfélszolgálatnak.", "en": "Run the command again. If it persists, get the output of systemctl status printerms-agent (Linux) and contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-S019", "platform": "unix", "step": "First connection with the link", "reported": true,
+      "meaning": { "hu": "Az ügynök települt és fut, de a várakozási időn belül nem csatlakozott a telepítő linkkel.", "en": "The agent is installed and running but did not connect with the install link within the wait." },
+      "whatToDo": { "hu": "Várj néhány percet: ha közben csatlakozik, a link állapota frissül. Ha nem, ellenőriztesd a kimenő HTTPS-t az api.printerms.com felé, vagy hagyd jóvá az ügynök aktiválási kódját.", "en": "Wait a few minutes: if it connects meanwhile, the link's state updates. If not, have outbound HTTPS to api.printerms.com checked, or approve the agent's activation code." }
+    },
+    {
+      "code": "PMS-S020", "platform": "unix", "step": "Interrupted", "reported": true,
+      "meaning": { "hu": "A telepítés megszakadt (Ctrl+C, vagy bezárták a terminált).", "en": "The installation was interrupted (Ctrl+C, or the terminal was closed)." },
+      "whatToDo": { "hu": "Kérd meg az ügyfelet, hogy futtassa újra a parancsot, és várja meg a végét.", "en": "Ask the client to run the command again and wait until it finishes." }
+    },
+    {
+      "code": "PMS-B001", "platform": "bootstrap", "step": "Installer download", "reported": true,
+      "meaning": { "hu": "A telepítőt nem sikerült letölteni vagy ideiglenes fájlba menteni.", "en": "The installer could not be downloaded or saved to a temporary file." },
+      "whatToDo": { "hu": "Ellenőriztesd, hogy a gép eléri-e a github.com címet HTTPS-en (tűzfal, proxy), és van-e szabad hely a /tmp mappában, majd futtassák újra a parancsot.", "en": "Have the client check that the computer reaches github.com over HTTPS (firewall, proxy) and that /tmp has free space, then run the command again." }
+    },
+    {
+      "code": "PMS-B002", "platform": "bootstrap", "step": "Installer verification", "reported": true,
+      "meaning": { "hu": "A letöltött telepítő ellenőrzése nem sikerült: a lenyomat nem egyezik.", "en": "Verifying the downloaded installer failed: the checksum does not match." },
+      "whatToDo": { "hu": "Futtassák újra a parancsot. Ha megmarad, valami (például proxy) módosítja a letöltést: írj a PrinterMS ügyfélszolgálatnak.", "en": "Run the command again. If it persists, something (for example a proxy) changes the download: contact PrinterMS support." }
+    },
+    {
+      "code": "PMS-B003", "platform": "bootstrap", "step": "Administrator rights", "reported": true,
+      "meaning": { "hu": "A parancs nem rendszergazdaként futott, és a gépen nincs sudo.", "en": "The command did not run as administrator and this computer has no sudo." },
+      "whatToDo": { "hu": "Kérd meg az ügyfelet, hogy root felhasználóként futtassa a parancsot.", "en": "Ask the client to run the command as the root user." }
+    },
+    {
+      "code": "PMS-B004", "platform": "bootstrap", "step": "macOS version", "reported": true,
+      "meaning": { "hu": "A macOS túl régi, legalább macOS 13 Ventura kell.", "en": "macOS is too old: at least macOS 13 Ventura is required." },
+      "whatToDo": { "hu": "Frissíttesd a gépet, vagy telepítsetek egy másik gépre ugyanazon a hálózaton.", "en": "Have the Mac updated, or install on another computer on the same network." }
+    }
+  ]
+}

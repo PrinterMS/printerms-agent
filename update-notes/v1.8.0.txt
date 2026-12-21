@@ -1,0 +1,7 @@
+A számlálók és a festékszintek akár óránként is leolvashatók; a gyakoriságot hálózatonként a PrinterMS-ben állíthatod be.
+A változatlan számlálóállást az ügynök nem küldi el újra, csak naponta egyszer, így kevesebb adat megy át a hálózaton.
+Sok nyomtató esetén a leolvasások egyenletesen oszlanak el az órán belül.
+Új parancs: printerms-agent --check, amely telepítés nélkül megmutatja, mely nyomtatókat tudja kiolvasni a PrinterMS.
+Támogatás kérésekor az ügynök egyszer, kitakarva beolvassa az adott nyomtatót; ez a futtató gépen letiltható.
+A nyomtató működési állapotát (nyomtat, készenlét) az ügynök már nem küldi el; a hibák továbbra is azonnal megérkeznek.
+Új nyomtatótípusok támogatása aláírt csomagban, ügynökfrissítés nélkül érkezhet.

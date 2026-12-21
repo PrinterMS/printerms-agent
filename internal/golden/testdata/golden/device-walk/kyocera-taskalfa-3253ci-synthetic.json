@@ -1,0 +1,11 @@
+{
+  "error": "device walk collected no bindings",
+  "stats": {
+    "roots": 7,
+    "bindings": 0,
+    "redacted": 0,
+    "dropped": 0,
+    "duration_ms": 0,
+    "profile_version": 6
+  }
+}

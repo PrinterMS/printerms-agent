@@ -1,0 +1,10 @@
+[Unit]
+Description=Watch for a PrinterMS agent decommission request
+Documentation=https://printerms.com/docs/agent
+
+[Path]
+PathExists=/run/printerms-agent/decommission.request
+Unit=printerms-agent-decommission.service
+
+[Install]
+WantedBy=multi-user.target

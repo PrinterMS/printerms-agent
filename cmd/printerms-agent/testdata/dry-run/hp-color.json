@@ -1,0 +1,1220 @@
+{
+  "boundary_version": 1,
+  "labels": [
+    {
+      "evidence_label": {
+        "s": "Black Toner"
+      },
+      "field": "supply_name",
+      "original": "Black Toner",
+      "sent": "Black Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Cyan Toner"
+      },
+      "field": "supply_name",
+      "original": "Cyan Toner",
+      "sent": "Cyan Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Magenta Toner"
+      },
+      "field": "supply_name",
+      "original": "Magenta Toner",
+      "sent": "Magenta Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Yellow Toner"
+      },
+      "field": "supply_name",
+      "original": "Yellow Toner",
+      "sent": "Yellow Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Drum Unit"
+      },
+      "field": "supply_name",
+      "original": "Drum Unit",
+      "sent": "Drum Unit"
+    },
+    {
+      "evidence_label": {
+        "s": "Waste Toner Box"
+      },
+      "field": "supply_name",
+      "original": "Waste Toner Box",
+      "sent": "Waste Toner Box"
+    },
+    {
+      "evidence_label": {
+        "s": "Fuser Unit"
+      },
+      "field": "supply_name",
+      "original": "Fuser Unit",
+      "sent": "Fuser Unit"
+    },
+    {
+      "evidence_label": {
+        "h": "ye5ml2qwrlwaysjdbb6nkr6x33",
+        "n": 25,
+        "shape": "Aa . Aa Aa a"
+      },
+      "field": "status_detail",
+      "original": "Ready / Energy Saver mode",
+      "sent": "Ready / Energy Saver mode"
+    },
+    {
+      "evidence_label": {
+        "h": "kmaovacamz2cyfc23mvexnskn7",
+        "n": 23,
+        "shape": "Aa a. Aa a"
+      },
+      "field": "status_alert[printer_mib]",
+      "original": "Toner low. Replace soon",
+      "sent": "Toner low. Replace soon"
+    },
+    {
+      "evidence_label": {
+        "s": "Black Toner"
+      },
+      "field": "evidence_label",
+      "original": "Black Toner",
+      "sent": "Black Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Cyan Toner"
+      },
+      "field": "evidence_label",
+      "original": "Cyan Toner",
+      "sent": "Cyan Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Drum Unit"
+      },
+      "field": "evidence_label",
+      "original": "Drum Unit",
+      "sent": "Drum Unit"
+    },
+    {
+      "evidence_label": {
+        "s": "Fuser Unit"
+      },
+      "field": "evidence_label",
+      "original": "Fuser Unit",
+      "sent": "Fuser Unit"
+    },
+    {
+      "evidence_label": {
+        "s": "Magenta Toner"
+      },
+      "field": "evidence_label",
+      "original": "Magenta Toner",
+      "sent": "Magenta Toner"
+    },
+    {
+      "evidence_label": {
+        "s": "Waste Toner Box"
+      },
+      "field": "evidence_label",
+      "original": "Waste Toner Box",
+      "sent": "Waste Toner Box"
+    },
+    {
+      "evidence_label": {
+        "s": "Yellow Toner"
+      },
+      "field": "evidence_label",
+      "original": "Yellow Toner",
+      "sent": "Yellow Toner"
+    }
+  ],
+  "notice": "Local dry run: nothing was sent to PrinterMS. Each request below is the exact body the agent would send.",
+  "printers": 1,
+  "requests": [
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "heartbeat",
+        "captured_at": "0001-01-01T00:00:00Z",
+        "health": {
+          "boundary_version": 1,
+          "collection_channels": [
+            "snmp",
+            "web"
+          ],
+          "collection_flags": {
+            "enterprise_subtree": true,
+            "labels": true,
+            "report_printer_address": true,
+            "survey": true
+          },
+          "command_delivery_protocol": 1,
+          "counter_interval_min_minutes": 60,
+          "device_count": 1,
+          "device_walk_protocol": 1,
+          "discovery_state": "pending",
+          "evidence_outbox_full": false,
+          "evidence_plan_rejected": 0,
+          "evidence_protocol": 1,
+          "ledger_state": "on",
+          "out_of_scope_devices": 0,
+          "outbox_capacity_reached": false,
+          "outbox_dead_letter_batches": 0,
+          "outbox_pending_batches": 6,
+          "outbox_stored_bytes": "varies",
+          "rejected_cidrs_unparsed": 0,
+          "scan_range_policy": "open",
+          "security_protocol": 1,
+          "self_update_supported": false,
+          "snmp_min_version": "v1",
+          "snmp_weak_v3_crypto": false,
+          "token_storage": "file",
+          "unidentified_printer_protocol": 1,
+          "update_mode": "approval",
+          "work_assignment_protocol": 1
+        },
+        "kind": "heartbeat",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-1",
+        "captured_at": "varies",
+        "counters": [
+          {
+            "captured_at": "varies",
+            "color": 28100,
+            "counter_rule": "builtin:builtin:auto:mono=false",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "has_split": true,
+            "mono": 60020,
+            "scan": 4550,
+            "total": 88120,
+            "total_unit": "impressions",
+            "uptime_sec": 86770
+          }
+        ],
+        "kind": "counters",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-2",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "metric": "counter",
+            "reason": "available",
+            "source": "standard_and_vendor",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-3",
+        "captured_at": "varies",
+        "kind": "supplies",
+        "platform": "varies",
+        "supplies": [
+          {
+            "captured_at": "varies",
+            "color": "Black",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "level_pct": 0,
+            "level_raw": 0,
+            "max_capacity": 100,
+            "status": "out",
+            "supply_class": "toner",
+            "supply_name": "Black Toner",
+            "unit": "percent"
+          },
+          {
+            "captured_at": "varies",
+            "color": "Cyan",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "level_pct": 66,
+            "level_raw": 66,
+            "max_capacity": 100,
+            "status": "ok",
+            "supply_class": "toner",
+            "supply_name": "Cyan Toner",
+            "unit": "percent"
+          },
+          {
+            "captured_at": "varies",
+            "color": "Magenta",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "level_pct": 25,
+            "level_raw": 750,
+            "max_capacity": 3000,
+            "status": "ok",
+            "supply_class": "toner",
+            "supply_name": "Magenta Toner",
+            "unit": "tenthsOfGrams"
+          },
+          {
+            "captured_at": "varies",
+            "color": "Yellow",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "level_pct": 10,
+            "level_raw": 1200,
+            "max_capacity": 12000,
+            "status": "low",
+            "supply_class": "toner",
+            "supply_name": "Yellow Toner",
+            "unit": "impressions"
+          },
+          {
+            "captured_at": "varies",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "level_pct": 75,
+            "level_raw": 45000,
+            "max_capacity": 60000,
+            "status": "ok",
+            "supply_class": "drum",
+            "supply_name": "Drum Unit",
+            "unit": "impressions"
+          },
+          {
+            "captured_at": "varies",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "status": "some",
+            "supply_class": "waste",
+            "supply_name": "Waste Toner Box",
+            "unit": "percent"
+          },
+          {
+            "captured_at": "varies",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "max_capacity": 100,
+            "status": "unknown",
+            "supply_class": "fuser",
+            "supply_name": "Fuser Unit",
+            "unit": "percent"
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-4",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "metric": "toner",
+            "reason": "available",
+            "source": "standard_mib",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-5",
+        "captured_at": "varies",
+        "kind": "status",
+        "platform": "varies",
+        "statuses": [
+          {
+            "alert_sources_collected": [
+              "printer_mib"
+            ],
+            "alerts": [
+              {
+                "code": 1101,
+                "description": "Toner low. Replace soon",
+                "group": 11,
+                "index": "1.1",
+                "severity": 4,
+                "source": "printer_mib",
+                "training": 4
+              }
+            ],
+            "alerts_collected": true,
+            "captured_at": "varies",
+            "detail": "Ready / Energy Saver mode",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "page_count_total": 88120
+          }
+        ]
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-6",
+        "capabilities": [
+          {
+            "captured_at": "varies",
+            "definition_version": "builtin-v1",
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "metric": "errors",
+            "reason": "available",
+            "source": "combined",
+            "state": "available"
+          }
+        ],
+        "captured_at": "varies",
+        "kind": "capabilities",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    },
+    {
+      "body": {
+        "agent_version": "0.1.0-dev",
+        "architecture": "varies",
+        "batch_id": "batch-7",
+        "captured_at": "varies",
+        "evidence": [
+          {
+            "boundary": 1,
+            "channels": [
+              "snmp"
+            ],
+            "device": {
+              "firmware": "2409048_052583",
+              "ip": "192.0.2.10",
+              "manufacturer": "HP",
+              "model": "HP Color LaserJet MFP M480f",
+              "serial": "SANITIZED-HP-COLOR-0001"
+            },
+            "manifest": "sha256:2f28aa1eacfd4dc670928f00243619883ca05e7df7abdb38ca7537a3915f207b",
+            "mode": "survey",
+            "parser": 1,
+            "snapshot": {
+              "captured_at": "varies",
+              "coverage": [
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.1",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.25.3",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.2.1.43",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.2699.1.2",
+                  "s": "complete",
+                  "src": "standard"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.3",
+                  "s": "complete",
+                  "src": "pen_sys"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16",
+                  "s": "complete",
+                  "src": "pen_sys"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.11.2.3.9.4.2.1.2.2",
+                  "s": "complete",
+                  "src": "pen_sys"
+                },
+                {
+                  "m": "walk",
+                  "root": "1.3.6.1.4.1.11.2.3.9.4.2.1.4",
+                  "s": "complete",
+                  "src": "pen_sys"
+                }
+              ],
+              "identity": {
+                "aliases": [],
+                "pen_hr": [
+                  11
+                ],
+                "pen_sys": 11,
+                "sys_object_id": "1.3.6.1.4.1.11.2.3.9.1"
+              },
+              "snmp": [
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.1.0",
+                  "s": "HP ETHERNET MULTI-ENVIRONMENT,ROM none,JETDIRECT,JD153,EEPROM JSI24090012",
+                  "t": "id"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.1.2.0",
+                  "s": "1.3.6.1.4.1.11.2.3.9.1",
+                  "t": "oid"
+                },
+                {
+                  "a": "i",
+                  "i": 8677035,
+                  "o": "1.3.6.1.2.1.1.3.0",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.4.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.5.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.1.6.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.25.3.2.1.2.1",
+                  "s": "1.3.6.1.2.1.25.3.1.5",
+                  "t": "oid"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.25.3.2.1.3.1",
+                  "s": "HP Color LaserJet MFP M480f",
+                  "t": "id"
+                },
+                {
+                  "a": "oid",
+                  "o": "1.3.6.1.2.1.25.3.2.1.4.1",
+                  "s": "1.3.6.1.4.1.11.2.3.9.1",
+                  "t": "oid"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.2.1.25.3.2.1.5.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.25.3.5.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.25.3.5.1.2.1",
+                  "s": "00",
+                  "t": "hex"
+                },
+                {
+                  "a": "i",
+                  "i": 15,
+                  "o": "1.3.6.1.2.1.43.5.1.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.5.1.1.17.1",
+                  "s": "SANITIZED-HP-COLOR-0001",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.10.2.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 88120,
+                  "o": "1.3.6.1.2.1.43.10.2.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.10.2.1.6.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.10.2.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.3.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.4.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 9,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 15,
+                  "o": "1.3.6.1.2.1.43.11.1.1.5.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Black Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.1",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Cyan Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.2",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Magenta Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.3",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Yellow Toner"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.4",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Drum Unit"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.5",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Waste Toner Box"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.6",
+                  "t": "lbl"
+                },
+                {
+                  "a": "s",
+                  "l": {
+                    "s": "Fuser Unit"
+                  },
+                  "o": "1.3.6.1.2.1.43.11.1.1.6.1.7",
+                  "t": "lbl"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 13,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 7,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 19,
+                  "o": "1.3.6.1.2.1.43.11.1.1.7.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 3000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 12000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 60000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": -2,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 100,
+                  "o": "1.3.6.1.2.1.43.11.1.1.8.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 0,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 66,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 750,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1200,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.4",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 45000,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.5",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": -3,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.6",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": -2,
+                  "o": "1.3.6.1.2.1.43.11.1.1.9.1.7",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.2",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.3",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.12.1.1.4.1.4",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.16.5.1.2.1.2",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.2.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 4,
+                  "o": "1.3.6.1.2.1.43.18.1.1.3.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 11,
+                  "o": "1.3.6.1.2.1.43.18.1.1.4.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1101,
+                  "o": "1.3.6.1.2.1.43.18.1.1.7.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.2.1.43.18.1.1.8.1.1",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.3.2.0",
+                  "s": "HP Color LaserJet MFP M480f",
+                  "t": "id"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.3.3.0",
+                  "s": "SANITIZED-HP-COLOR-0001",
+                  "t": "id"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.3.5.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.3.6.0",
+                  "t": "redacted",
+                  "why": "class"
+                },
+                {
+                  "a": "i",
+                  "i": 500,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.1.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1000,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.1.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1500,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.1.3",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.2.1",
+                  "s": "0101007f",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.2.2",
+                  "s": "0102007f",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.2.3",
+                  "s": "0103007f",
+                  "t": "hex"
+                },
+                {
+                  "a": "i",
+                  "i": 120,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.3.1",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 240,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.3.2",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 360,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.3.3",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.4.1",
+                  "s": "0201",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.4.2",
+                  "s": "0202",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.4.3",
+                  "s": "0203",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.5.1",
+                  "s": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.5.2",
+                  "s": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.1.5.3",
+                  "s": "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3",
+                  "t": "hex"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.1.16.2.2.0",
+                  "s": "deadbeef",
+                  "t": "hex"
+                },
+                {
+                  "a": "i",
+                  "i": 3100,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.2.2.1.44.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 1450,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.2.2.1.74.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 88120,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.4.1.2.5.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 60020,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.4.1.2.6.0",
+                  "t": "int"
+                },
+                {
+                  "a": "i",
+                  "i": 28100,
+                  "o": "1.3.6.1.4.1.11.2.3.9.4.2.1.4.1.2.7.0",
+                  "t": "int"
+                },
+                {
+                  "a": "s",
+                  "o": "1.3.6.1.4.1.2699.1.2.1.2.1.1.3.1",
+                  "s": "MFG:HP;MDL:HP Color LaserJet MFP M480f;CMD:PCL,PJL,POSTSCRIPT;CLS:PRINTER;",
+                  "t": "id"
+                },
+                {
+                  "a": "i",
+                  "i": 2,
+                  "o": "1.3.6.1.4.1.2699.1.2.1.2.1.1.4.1",
+                  "t": "int"
+                }
+              ],
+              "stable": true
+            }
+          }
+        ],
+        "kind": "evidence",
+        "platform": "varies"
+      },
+      "method": "POST",
+      "path": "/api/v1/dca/telemetry"
+    }
+  ]
+}

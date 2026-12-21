@@ -1,0 +1,6 @@
+agent.printerms.com
+api.printerms.com
+ghcr.io
+github.com
+objects.githubusercontent.com
+release-assets.githubusercontent.com

@@ -1,0 +1,11 @@
+{
+  "CodeAgain": "You can retrieve the code later with:",
+  "SetupFooter": "Installation finishes after approval. If this window closes,\n  run the same installer again to retrieve the same code.",
+  "CodeBanner": "\n%s\n  PrinterMS Agent - awaiting activation\n\n  ACTIVATION CODE: %s\n\n  1. Open PrinterMS: Networks > New agent\n  2. Enter the code above and approve the agent.\n\n  Valid until: %s. The agent requests a new code when this one expires.\n  %s\n%s\n\n",
+  "ApprovedBanner": "\n%s\n  The agent is connected to PrinterMS.\n\n  Organisation: %s\n  Network:      %s\n  Agent name:   %s\n%s\n\n",
+  "DeniedBanner": "\n%s\n  A PrinterMS user declined activation for this computer.\n  If this was a mistake, request a new code:\n\n      %s\n%s\n\n",
+  "DormantBanner": "\n%s\n  Activation is paused because nobody approved the agent in time.\n  To request a new code, run:\n\n      %s\n%s\n\n",
+  "NativeCommand": "sudo env PRINTERMS_LANGUAGE={language} printerms-agent --activation-code",
+  "ContainerCommand": "docker exec -e PRINTERMS_LANGUAGE={language} <container-name> printerms-agent --activation-code",
+  "WindowsCommand": "set \"PRINTERMS_LANGUAGE={language}\" && \"%ProgramFiles%\\PrinterMS\\Agent\\printerms-agent.exe\" --activation-code (run as administrator)"
+}

@@ -1,0 +1,4 @@
+Konica Minolta színes gépeken megjelenik a külön fekete-fehér és színes számláló.
+Megbízhatóbb festékszint-olvasás: ha egy nyomtató hibásan vagy darabokban válaszol, az ügynök lassabban, soronként olvas újra.
+Egyfestékes gépeken a szín nélküli tonersor is fekete festékként jelenik meg.
+Ha a festékszint nem olvasható, a pontos ok az ügynök naplójába kerül.

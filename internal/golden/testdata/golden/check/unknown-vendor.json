@@ -1,0 +1,30 @@
+{
+  "language": "en",
+  "generated_at": "2026-01-02T03:04:05Z",
+  "agent_version": "golden",
+  "ranges": [
+    "192.0.2.10/32"
+  ],
+  "probed": 1,
+  "requested": 1,
+  "printers": [
+    {
+      "address": "192.0.2.10",
+      "manufacturer": "",
+      "model": "Network Printer",
+      "counters": {
+        "state": "partial",
+        "detail": "total meter reading only; no black-and-white/colour breakdown"
+      },
+      "toner": {
+        "state": "full",
+        "detail": "Toner cartridges with percentage levels: 4"
+      },
+      "errors": {
+        "state": "full",
+        "detail": "standard alert table available"
+      }
+    }
+  ],
+  "notice": "Local check: this report was created on this computer. Nothing was sent to PrinterMS. It contains no serial numbers."
+}

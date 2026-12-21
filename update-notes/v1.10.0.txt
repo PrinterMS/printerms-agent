@@ -1,0 +1,6 @@
+Az ügynök, valamint a Windows-, Linux- és macOS-telepítési útmutatók magyarul és angolul is használhatók.
+A Windows-telepítőben a telepítés, frissítés és eltávolítás előtt választható nyelv; a kiválasztott nyelv a művelet végéig megmarad.
+A helyi nyomtató-kompatibilitási ellenőrzés képernyős eredménye és letölthető riportja is követi a választott nyelvet.
+A hálózat oldalán láthatók a gépen beállított, de a felhőben még nem figyelt IP-címtartományok, és jóváhagyással felvehetők.
+Pontosabb festékszint- és firmware-adatok Konica Minolta gépeken, valamint javított Brother lapolvasószámlálók.
+Biztonsági és kompatibilitási frissítések az ügynökben és a Windows-telepítőben.

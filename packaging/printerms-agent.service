@@ -1,0 +1,42 @@
+[Unit]
+Description=PrinterMS Data Collection Agent
+Documentation=https://printerms.com/docs/agent
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=printerms-agent
+Group=printerms-agent
+UMask=0077
+ExecStart=/usr/bin/printerms-agent --config /etc/printerms-agent/agent.json
+Restart=always
+RestartSec=10
+# The long-running collector is unprivileged. Remote removal is handled by the separately sandboxed
+# printerms-agent-decommission.service root one-shot after a two-phase fixed-marker handshake.
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RestrictAddressFamilies=AF_UNIX AF_NETLINK AF_INET AF_INET6
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+CapabilityBoundingSet=
+AmbientCapabilities=
+RuntimeDirectory=printerms-agent
+RuntimeDirectoryMode=0700
+# The device token and outbox live here; data_dir in agent.json points to it.
+ReadWritePaths=/var/lib/printerms-agent
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,85 @@
+{
+  "baseline": {
+    "sys_object_id": "1.3.6.1.4.1.99999.3",
+    "sys_descr": "Office Printer",
+    "manufacturer": "",
+    "model": "Office Printer",
+    "firmware": "",
+    "serial": "",
+    "total_count": null,
+    "counter_unit": "",
+    "uptime_seconds": 90103,
+    "printer_status": "unknown",
+    "printer_status_available": false,
+    "error_bits": null,
+    "supplies": []
+  },
+  "counters": {
+    "total": null,
+    "total_unit": "",
+    "total_wrap_bits": 0,
+    "uptime_seconds": 90103
+  },
+  "marker_counter": {
+    "total": null,
+    "unit": ""
+  },
+  "standard_serial": "",
+  "vendor_serial": "",
+  "defined_serial": "",
+  "vendor_counters": {
+    "supported": false,
+    "total": null,
+    "mono": null,
+    "color": null,
+    "print": null,
+    "copy": null,
+    "scan": null,
+    "fax": null,
+    "scan_source": "",
+    "serial": "",
+    "model": "",
+    "total_includes_unsplit_pages": false,
+    "total_is_marker_life": false,
+    "split_withheld": false,
+    "color_withheld": false,
+    "total_withheld": false,
+    "has_split": false,
+    "split_reported": false,
+    "color_observed": false
+  },
+  "counter_selection_revision": 0,
+  "supplies": {
+    "color": {
+      "supplies": [],
+      "source": "standard",
+      "error": "standard toner snapshot contradicts certified device color capability: no toner rows"
+    },
+    "monochrome": {
+      "supplies": [],
+      "source": "standard",
+      "error": "standard toner snapshot contradicts certified device color capability: no toner rows"
+    },
+    "unknown": {
+      "supplies": [],
+      "source": "standard"
+    }
+  },
+  "status": {
+    "printer_status": "unknown",
+    "error_bits": null,
+    "page_total": null,
+    "detected_error_state_available": false,
+    "console_text": "",
+    "alerts": [],
+    "alerts_complete": true,
+    "alerts_available": true,
+    "console_available": true,
+    "vendor_errors_available": false,
+    "vendor_faults": []
+  },
+  "alerts": [],
+  "alerts_complete": true,
+  "console_text": "",
+  "proven_monochrome_engine": false
+}

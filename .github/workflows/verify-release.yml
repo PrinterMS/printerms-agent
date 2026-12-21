@@ -1,0 +1,51 @@
+name: verify-release
+run-name: Verify ${{ inputs.tag }}
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag, for example v2.1.0
+        required: true
+        type: string
+      sha256sums:
+        description: SHA256SUMS of the unsigned release binaries
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  # ADR-0729
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ inputs.tag }}
+          persist-credentials: false
+
+      - uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7.1.0
+        with:
+          go-version-file: go.mod
+          cache: false
+
+      - name: Rebuild the release binaries
+        env:
+          TAG: ${{ inputs.tag }}
+        run: scripts/build.sh "${TAG#v}" out
+
+      - name: Compare with the published sums
+        env:
+          EXPECTED: ${{ inputs.sha256sums }}
+        run: |
+          printf '%s\n' "$EXPECTED" | tr -d '\r' | sed '/^$/d' > expected.txt
+          { echo "## Rebuilt binaries"; echo '```text'; cat out/SHA256SUMS; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          if diff -u expected.txt out/SHA256SUMS; then
+            echo "Every binary matches the release byte for byte." >> "$GITHUB_STEP_SUMMARY"
+          else
+            echo "The rebuilt binaries differ from the release." >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi

@@ -1,0 +1,5 @@
+Pontosabb festékszintek Ricoh gépeken: kifogyóban lévő kazettánál is a gyártói értéket látod.
+Megjelenik a nyomtatók firmware-verziója (Ricoh, Canon, Kyocera, HP, Brother, Lexmark, más gyártóknál IPP-n keresztül).
+Ha az SNMP nem ad festékszintet (például Canon gépeken), az ügynök IPP-n keresztül kérdezi le.
+A magyar nyelvű gépek festékneveiben nincsenek többé hibás karakterek.
+Megbízhatóbb automatikus frissítés: a letöltés a PrinterMS saját címéről jön, hiba után az ügynök fokozatosan próbálja újra.

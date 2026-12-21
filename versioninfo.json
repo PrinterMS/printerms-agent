@@ -1,0 +1,23 @@
+{
+  "FixedFileInfo": {
+    "FileVersion": { "Major": 1, "Minor": 0, "Patch": 0, "Build": 0 },
+    "ProductVersion": { "Major": 1, "Minor": 0, "Patch": 0, "Build": 0 },
+    "FileFlagsMask": "3f",
+    "FileFlags": "00",
+    "FileOS": "040004",
+    "FileType": "01",
+    "FileSubType": "00"
+  },
+  "StringFileInfo": {
+    "CompanyName": "PrinterMS",
+    "FileDescription": "PrinterMS Data Collection Agent - SNMP printer telemetry over outbound HTTPS",
+    "InternalName": "printerms-agent",
+    "LegalCopyright": "Copyright (c) PrinterMS",
+    "OriginalFilename": "printerms-agent.exe",
+    "ProductName": "PrinterMS Data Collection Agent",
+    "Comments": "Read-only printer monitoring. No network server; HTTPS cloud and bounded LAN discovery only. https://printerms.com"
+  },
+  "VarFileInfo": {
+    "Translation": { "LangID": "0409", "CharsetID": "04B0" }
+  }
+}

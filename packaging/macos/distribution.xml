@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- PrinterMS Agent macOS installer package. build-macos-pkg.sh substitutes the version. -->
+<installer-gui-script minSpecVersion="2">
+    <title>PrinterMS Agent</title>
+    <organization>com.printerms</organization>
+    <domains enable_localSystem="true" enable_anywhere="false" enable_currentUserHome="false"/>
+    <options customize="never" require-scripts="true" rootVolumeOnly="true" hostArchitectures="x86_64,arm64"/>
+    <allowed-os-versions>
+        <os-version min="13.0"/>
+    </allowed-os-versions>
+    <choices-outline>
+        <line choice="default">
+            <line choice="com.printerms.agent"/>
+        </line>
+    </choices-outline>
+    <choice id="default"/>
+    <choice id="com.printerms.agent" visible="false">
+        <pkg-ref id="com.printerms.agent"/>
+    </choice>
+    <pkg-ref id="com.printerms.agent" version="__VERSION__" onConclusion="none">printerms-agent-component.pkg</pkg-ref>
+</installer-gui-script>

@@ -1,0 +1,11 @@
+{
+  "Invalid": "scan range {quotedItem} must be an IPv4 address or an IPv4 CIDR",
+  "PrefixOutOfBounds": "scan range {quotedItem} must use a prefix between /{min} and /{max}",
+  "Reserved": "scan range {quotedItem} is a loopback (127.0.0.0/8), multicast (224.0.0.0/4), 0.0.0.0/8 or broadcast address and cannot be scanned",
+  "LinkLocal": "scan range {quotedItem} is a link-local address (169.254.0.0/16) and cannot be scanned",
+  "Metadata": "scan range {quotedItem} is or contains a cloud metadata address (169.254.169.254, 100.100.100.200) and cannot be scanned",
+  "Public": "scan range {quotedItem} is a public address and cannot be set from the cloud; list it in agent.json cidrs on this computer instead",
+  "TooMany": "at most {limit} scan ranges may be requested",
+  "Guidance": "invalid --ranges value: {detail}. Example: --ranges=10.20.0.0/24,10.20.1.15",
+  "Unknown": "invalid --ranges value: {detail}. Example: --ranges=10.20.0.0/24,10.20.1.15"
+}

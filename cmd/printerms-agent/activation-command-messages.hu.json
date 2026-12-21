@@ -1,0 +1,7 @@
+{
+  "AdministratorRequired": "Ehhez a parancshoz rendszergazdai jog kell. Futtassa így:\n    %s\n",
+  "Activated": "Az ügynök aktiválva van.",
+  "ResumeFailed": "Az aktiválás újraindítása nem sikerült: %v\n",
+  "CodeUnavailable": "Még nincs aktiválási kód. Ellenőrizze, hogy fut-e a PrinterMS Agent szolgáltatás, és elérhető-e az internet, majd próbálja újra.",
+  "Expired": "Az aktiválási kód lejárt. A telepítés leáll, és az ügynök fájljai törlésre kerülnek.\nAz újrapróbálkozáshoz kérjen új telepítési meghívót a PrinterMS felhasználójától."
+}

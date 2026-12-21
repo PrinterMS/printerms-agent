@@ -1,0 +1,7 @@
+Ha egy frissítés nem sikerül, a PrinterMS-ben látod az okát és a teendőt (például tűzfal, tanúsítvány vagy vírusirtó).
+Egy sikertelen frissítés magától újrapróbálódik, és a PrinterMS-ben egy gombbal azonnal újra is indíthatod.
+Ha a gép nem éri el az agent.printerms.com címet, a frissítés a már engedélyezett api.printerms.com címen keresztül érkezik.
+Windows alatt a frissítés tovább vár a vírusirtóra és a szolgáltatás leállására, így ritkábban áll vissza az előző verzióra.
+A nyomtatóbeolvasás olvashatóan megőrzi a magyar nyelvű számláló- és kellékneveket és a típusazonosítót.
+A nyomtatóbeolvasás már nem küldi el az SNMP-közösségnevet és a nyomtatónak adott saját nevet.
+HP LaserJet P2055dn és hasonló gépeknél a firmware-verzió is megjelenik.

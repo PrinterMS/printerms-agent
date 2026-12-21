@@ -1,0 +1,30 @@
+[Unit]
+Description=PrinterMS agent privileged decommission helper
+Documentation=https://printerms.com/docs/agent
+After=printerms-agent.service
+Conflicts=printerms-agent-update.service
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+UMask=0077
+ExecStart=/usr/bin/printerms-agent --config /etc/printerms-agent/agent.json --privileged-decommission-helper
+TimeoutStartSec=90
+NoNewPrivileges=yes
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+ProtectSystem=false

@@ -1,0 +1,1688 @@
+{
+  "generated_by": "printerms-agent-capabilities",
+  "fields": [
+    {
+      "endpoint": "POST /api/v1/dca/enroll",
+      "path": "work_assignment_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/enroll",
+      "path": "code",
+      "type": "string",
+      "rule": "ledger_redacted"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/enroll",
+      "path": "agent_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/enroll",
+      "path": "hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/enroll",
+      "path": "platform",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/enroll",
+      "path": "architecture",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "work_assignment_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "install_ticket",
+      "type": "string",
+      "rule": "ledger_redacted"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "install_token",
+      "type": "string",
+      "rule": "ledger_redacted"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "device_code",
+      "type": "string",
+      "rule": "ledger_redacted"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "user_code",
+      "type": "string",
+      "rule": "ledger_redacted"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "agent_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "platform",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "architecture",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "local_subnets[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations",
+      "path": "requested_cidrs[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-authorizations/token",
+      "path": "device_code",
+      "type": "string",
+      "rule": "ledger_redacted"
+    },
+    {
+      "endpoint": "POST /api/v1/public/dca/install-link/setup-failure",
+      "path": "code",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "agent_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "platform",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "architecture",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "batch_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "kind",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].total",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].total_unit",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].mono",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].color",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].scan",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].uptime_sec",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].reset_detected",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].has_split",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].total_is_mono",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "counters[].counter_rule",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].supply_name",
+      "type": "string",
+      "rule": "mask"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].supply_class",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].color",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].level_pct",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].level_raw",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].max_capacity",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].unit",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "supplies[].status",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].device_status",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].detail",
+      "type": "string",
+      "rule": "mask_alert"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].error_bits",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].page_count_total",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].source",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].index",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].severity",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].training",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].group",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].code",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts[].description",
+      "type": "string",
+      "rule": "mask_alert"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alerts_collected",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "statuses[].alert_sources_collected[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].observed_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].severity",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].code",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].description",
+      "type": "string",
+      "rule": "mask_alert"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "alerts[].alert_group",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].metric",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].source",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].reason",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "capabilities[].definition_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.hostname",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].definition_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].bundle_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].total",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].mono",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].color",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].has_split",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "shadow_counters[].total_is_mono",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].device.ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].device.mac",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].boundary",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].manifest",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].plan_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].mode",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].cursor",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].channels[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].parser",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.captured_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.stable",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.identity.sys_object_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.identity.pen_sys",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.identity.pen_hr[]",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.identity.aliases[]",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].o",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].t",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].a",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].i",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].s",
+      "type": "string",
+      "rule": "value_class"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].l.s",
+      "type": "string",
+      "rule": "label"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].l.h",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].l.n",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].l.shape",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].c[]",
+      "type": "string",
+      "rule": "code_tokens"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.snmp[].why",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.coverage[].root",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.coverage[].m",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.coverage[].s",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.coverage[].last",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.coverage[].src",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.coverage[].budget",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.ipp[].n",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.ipp[].i",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.ipp[].s",
+      "type": "string",
+      "rule": "value_class"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.ipp_state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http[].p",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http[].l[].s",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http[].l[].h",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http[].l[].n",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http[].l[].shape",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http[].i",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http_pages[].p",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "evidence[].snapshot.http_pages[].s",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.discovery_state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.command_delivery_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.command_delivery_ack",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.work_assignment_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.device_walk_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.model_definition_shadow_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update_manifest_envelope_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.model_definition_envelope_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.counter_interval_min_minutes",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.work_assignment_ready",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.self_update_supported",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.device_count",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.outbox_pending_batches",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.outbox_dead_letter_batches",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.outbox_stored_bytes",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.outbox_capacity_reached",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update.state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update.target_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update.manifest_sequence",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update.failure_code",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update.failure_detail",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update.not_before",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.local_cidrs[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.security_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.scan_range_policy",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.rejected_cidrs[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.rejected_cidrs_unparsed",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.out_of_scope_devices",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.update_mode",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.snmp_min_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.snmp_weak_v3_crypto",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.token_storage",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.token_dpapi_read",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printer_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printers[].ip",
+      "type": "string",
+      "rule": "report_printer_address"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printers[].manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printers[].model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printers[].firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printers[].sys_object_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.unidentified_printers[].last_seen_at",
+      "type": "time"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.desktop_integration_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.tray_icon_state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.status_shortcut_state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.evidence_protocol",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.boundary_version",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.collection_channels[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.collection_flags.enterprise_subtree",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.collection_flags.labels",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.collection_flags.survey",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.collection_flags.report_printer_address",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.ledger_state",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.evidence_plan_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.evidence_plan_rejected",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/telemetry",
+      "path": "health.evidence_outbox_full",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/update-approval",
+      "path": "target_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/update-approval",
+      "path": "manifest_sequence",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "agent_version",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.roots",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.bindings",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.redacted",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.dropped",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.truncated_roots[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.failed_roots[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.duration_ms",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "stats.profile_version",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.schema_version",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.level",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.captured_at",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.sanitization_reviewed",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.counter_reference",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.counter_reference_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.toner_reference",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.toner_reference_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.error_reference",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.error_reference_id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.evidence.notes",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.device.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.device.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.device.firmware",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.device.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.id",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.priority",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.model_pattern",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.firmware_pattern",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.sys_object_id_prefix",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.sys_descr_pattern",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.counter_strategy",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.total_is_mono",
+      "type": "boolean"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.toner_strategy",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.error_strategy",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.serial_oids[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_counter.metrics[].metric",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_counter.metrics[].aggregation",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_counter.metrics[].value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_counter.metrics[].oids[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.selector_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.selector_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.value_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.metrics[].metric",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.metrics[].aggregation",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_counter.metrics[].selectors[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].mode",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].level_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].capacity_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].name",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].color",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_toners[].value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.selector_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.selector_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.level_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.capacity_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.toners[].selector",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.toners[].mode",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.toners[].name",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_toner.toners[].color",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_errors[].key",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_errors[].oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_errors[].value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.scalar_errors[].clear_values[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_error.description_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_error.value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_error.key_prefix",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_error.proof_oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.definition.indexed_error.proof_value_type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.scalars[].oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.scalars[].type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.scalars[].integer",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.scalars[].string",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.scalars[].bytes_hex",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.walks[].root",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.walks[].bindings[].oid",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.walks[].bindings[].type",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.walks[].bindings[].integer",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.walks[].bindings[].string",
+      "type": "string",
+      "rule": "walk_profile"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.walks[].bindings[].bytes_hex",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.identity.manufacturer",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.identity.model",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.identity.serial",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.counter.total",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.counter.mono",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.counter.color",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.counter.scan",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.toner.supplies[].description",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.toner.supplies[].color",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.toner.supplies[].pct",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.toner.supplies[].status",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.phase",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.printer_status",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.error_bits[]",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.alerts[].index",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.alerts[].severity",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.alerts[].training",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.alerts[].group",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.alerts[].code",
+      "type": "integer"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.alerts[].description",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.vendor_faults[].key",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.vendor_faults[].description",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}",
+      "path": "fixture.expected.errors.console_text",
+      "type": "string"
+    },
+    {
+      "endpoint": "POST /api/v1/dca/device-walks/{request_id}/failure",
+      "path": "reason",
+      "type": "string"
+    }
+  ]
+}

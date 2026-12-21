@@ -1,0 +1,2 @@
+Konica Minolta gépeken az egyszínű és kétszínű oldalak is a színes számlálóba kerülnek.
+Konica Minolta fekete-fehér gépeken megjelenik a fekete festék szintje, színes gépeken mind a négy szín.

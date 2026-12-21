@@ -1,0 +1,135 @@
+{
+  "baseline": {
+    "sys_object_id": "1.3.6.1.4.1.367.1.1",
+    "sys_descr": "RICOH IM 2702 1.02 / RICOH Network Printer C model",
+    "manufacturer": "Ricoh",
+    "model": "IM 2702",
+    "firmware": "1.02",
+    "serial": "SANITIZED-RICOH-COLOR-0001",
+    "total_count": 245310,
+    "counter_unit": "impressions",
+    "uptime_seconds": 86523,
+    "printer_status": "idle",
+    "printer_status_available": true,
+    "error_bits": null,
+    "supplies": [
+      {
+        "description": "Toner",
+        "class": "toner",
+        "color": "Black",
+        "percent": 35,
+        "status": "ok",
+        "level_raw": 35,
+        "max_capacity": 100,
+        "unit": "percent"
+      }
+    ]
+  },
+  "counters": {
+    "total": 245310,
+    "total_unit": "impressions",
+    "total_wrap_bits": 32,
+    "uptime_seconds": 86523
+  },
+  "marker_counter": {
+    "total": 245310,
+    "unit": "impressions"
+  },
+  "standard_serial": "SANITIZED-RICOH-COLOR-0001",
+  "vendor_serial": "SANITIZED-RICOH-COLOR-0001",
+  "defined_serial": "",
+  "vendor_counters": {
+    "supported": true,
+    "total": 245310,
+    "mono": 245310,
+    "color": null,
+    "print": 180200,
+    "copy": 63900,
+    "scan": null,
+    "fax": 1210,
+    "scan_source": "",
+    "serial": "SANITIZED-RICOH-COLOR-0001",
+    "model": "IM 2702",
+    "total_includes_unsplit_pages": false,
+    "total_is_marker_life": false,
+    "split_withheld": false,
+    "color_withheld": false,
+    "total_withheld": false,
+    "has_split": true,
+    "split_reported": true,
+    "color_observed": false
+  },
+  "counter_selection_revision": 3,
+  "supplies": {
+    "color": {
+      "supplies": [],
+      "source": "standard_fallback",
+      "error": "standard toner snapshot contradicts certified device color capability: toner rows \"Toner\"=\"Black\""
+    },
+    "monochrome": {
+      "supplies": [
+        {
+          "description": "Toner Black",
+          "class": "toner",
+          "color": "Black",
+          "percent": 35,
+          "status": "ok",
+          "level_raw": 35,
+          "max_capacity": null,
+          "unit": "percent"
+        }
+      ],
+      "source": "vendor"
+    },
+    "unknown": {
+      "supplies": [
+        {
+          "description": "Toner Black",
+          "class": "toner",
+          "color": "Black",
+          "percent": 35,
+          "status": "ok",
+          "level_raw": 35,
+          "max_capacity": null,
+          "unit": "percent"
+        }
+      ],
+      "source": "vendor"
+    }
+  },
+  "status": {
+    "printer_status": "idle",
+    "error_bits": null,
+    "page_total": 245310,
+    "detected_error_state_available": true,
+    "console_text": "Ready / Energy Saver mode",
+    "alerts": [
+      {
+        "index": "1.1",
+        "severity": 4,
+        "training": 4,
+        "group": 11,
+        "code": 1101,
+        "description": "Toner low. Replace soon"
+      }
+    ],
+    "alerts_complete": true,
+    "alerts_available": true,
+    "console_available": true,
+    "vendor_errors_available": false,
+    "vendor_faults": []
+  },
+  "alerts": [
+    {
+      "index": "1.1",
+      "severity": 4,
+      "training": 4,
+      "group": 11,
+      "code": 1101,
+      "description": "Toner low. Replace soon"
+    }
+  ],
+  "alerts_complete": true,
+  "console_text": "Ready / Energy Saver mode",
+  "proven_monochrome_engine": true
+}
