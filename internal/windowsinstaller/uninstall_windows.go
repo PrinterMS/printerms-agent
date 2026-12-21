@@ -289,6 +289,7 @@ func validateInstalledDirectory(path string) error {
 	return nil
 }
 
+// ADR-0128
 func removeInstalledPayloadKeepingSetup(path string) error {
 	if err := validateInstalledDirectory(path); errors.Is(err, os.ErrNotExist) {
 		return nil
@@ -309,15 +310,12 @@ func removeInstalledPayloadKeepingSetup(path string) error {
 			errs = append(errs, safeRemoveTree(target))
 			continue
 		}
-		if err := os.Remove(target); err != nil {
-			if scheduleErr := winfs.DeleteOnReboot(target); scheduleErr != nil {
-				errs = append(errs, errors.Join(err, scheduleErr))
-			}
-		}
+		errs = append(errs, windowslayout.RetireFile(target))
 	}
 	return errors.Join(errs...)
 }
 
+// ADR-0128
 func removeInstalledSetupAndDirectory(path string) error {
 	if err := validateInstalledDirectory(path); errors.Is(err, os.ErrNotExist) {
 		return nil
@@ -326,11 +324,8 @@ func removeInstalledSetupAndDirectory(path string) error {
 	}
 	var errs []error
 	for _, name := range []string{windowslayout.MaintenanceExecutableName, windowslayout.LegacyMaintenanceExecutableName} {
-		setupPath := filepath.Join(path, name)
-		if err := os.Remove(setupPath); err != nil && !os.IsNotExist(err) {
-			if scheduleErr := winfs.DeleteOnReboot(setupPath); scheduleErr != nil {
-				return errors.Join(err, scheduleErr)
-			}
+		if err := windowslayout.RetireFile(filepath.Join(path, name)); err != nil {
+			return err
 		}
 	}
 	if err := os.Remove(path); err != nil {
